@@ -1,0 +1,186 @@
+{
+  "id": "ai-website-development-tuam",
+  "service": "Website Development with AI Integration",
+  "serviceSlug": "ai-website-development",
+  "location": "Tuam",
+  "locationSlug": "tuam",
+  "serviceNiche": "AI Digital Marketing Agency",
+
+  "pageTitle": "Website Development Tuam - AI-Enhanced Websites That Grow Business | Kraft",
+  "metaDescription": "Professional website development in Tuam with AI chatbots, personalization, and smart features. Modern, fast, mobile-optimized sites that convert visitors to customers.",
+  "heroHeadline": "Smart Website Development in Tuam",
+  "heroSubheadline": "AI-Enhanced • Conversion-Focused • Mobile-Optimized",
+
+  "description": "Kraft Agency creates powerful, AI-enhanced websites for Tuam businesses that do more than just look good—they actively drive growth, engage customers, and generate leads 24/7. In 2025, your website is often the first interaction potential customers have with your Tuam business. We ensure that first impression is exceptional, memorable, and conversion-focused.\n\nOur websites integrate intelligent features that traditional web developers can't offer. AI chatbots answer customer questions instantly, even at 3am when your Tuam business is closed. Personalization engines show each visitor the most relevant content and products based on their behavior. Smart forms adapt questions based on responses, making lead capture effortless. Predictive search helps customers find exactly what they need faster. These AI features don't just enhance user experience—they dramatically increase conversion rates and customer satisfaction.\n\nWhether you're a Tuam retailer launching e-commerce, a professional service firm building credibility online, a restaurant showcasing your menu, or a manufacturer displaying your products, we build websites perfectly suited to your goals. Every site is built on modern technology, loads lightning-fast, works flawlessly on mobile devices, and is optimized for search engines from day one. For Tuam businesses serious about online growth, Kraft Agency delivers websites that perform.",
+
+  "shortDescription": "Modern website development with AI integration for Tuam businesses. Conversion-focused, mobile-optimized websites with intelligent features that drive real business results.",
+
+  "benefits": [
+    "24/7 customer support via AI chatbots",
+    "Personalized user experiences that increase conversions",
+    "Blazing-fast load speeds (90+ PageSpeed scores)",
+    "Fully responsive across all devices",
+    "Built-in SEO optimization for Tuam searches",
+    "Secure, GDPR-compliant architecture",
+    "Easy-to-use content management",
+    "Integrated analytics and conversion tracking"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Business Analysis & Project Planning",
+      "description": "We immerse ourselves in your Tuam business—understanding your customers, analyzing competitors, defining goals, and mapping out required features. We create detailed project specifications, wireframes, and timelines."
+    },
+    {
+      "step": 2,
+      "title": "Custom Design & Prototyping",
+      "description": "Our design team creates beautiful, brand-aligned mockups focused on user experience and conversion. We develop clickable prototypes so you can experience the site flow before development begins."
+    },
+    {
+      "step": 3,
+      "title": "Development & AI Feature Implementation",
+      "description": "Developers build your site using cutting-edge technology (React, Next.js, or WordPress) and integrate AI features tailored to your needs. Every line of code is optimized for performance, security, and scalability."
+    },
+    {
+      "step": 4,
+      "title": "Content, SEO & Local Optimization",
+      "description": "We create compelling, SEO-optimized content that resonates with your Tuam audience. Technical SEO, local schema markup, and mobile optimization ensure maximum search visibility from launch day."
+    },
+    {
+      "step": 5,
+      "title": "Testing, Launch & Training",
+      "description": "Comprehensive testing across devices and browsers ensures flawless performance. We train your Tuam team on content management, then launch with careful monitoring. Post-launch support ensures everything runs smoothly."
+    }
+  ],
+
+  "pricingInfo": "Website investment varies by project scope. Starter websites with basic AI features begin at €3,500. Professional business sites with advanced AI integration range from €6,000-€12,000. E-commerce and custom platforms from €10,000-€25,000+. Monthly maintenance and hosting from €199/month.",
+
+  "serviceArea": "Tuam, Milltown, Dunmore, Headford, Claregalway, and all North Galway areas",
+  "availability": "Monday-Friday 9am-6pm for project consultation. 24/7 emergency technical support for critical website issues.",
+
+  "qualifications": [
+    "Full-Stack Web Developers",
+    "AI/ML Integration Specialists",
+    "Google Mobile-First Design Certified",
+    "Conversion Rate Optimization Experts",
+    "Accessibility (WCAG) Compliance Specialists"
+  ],
+  "yearsExperience": "12+ years in web development, 4+ years implementing AI solutions",
+  "guarantees": [
+    "100% mobile-responsive guarantee",
+    "Minimum 90 PageSpeed score",
+    "GDPR and security compliance",
+    "30 days post-launch support",
+    "Satisfaction guarantee—we make it right"
+  ],
+  "emergencyAvailable": true,
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Web designer working on modern website interface with creative design elements",
+      "caption": "Custom website development for Tuam businesses",
+      "credit": {
+        "photographer": "Domenico Loia",
+        "unsplashUrl": "https://unsplash.com/photos/hGV2TfOh0ns"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Website analytics dashboard showing performance metrics",
+        "caption": "Track website performance with detailed analytics",
+        "credit": {
+          "photographer": "Carlos Muza",
+          "unsplashUrl": "https://unsplash.com/photos/hpjSkU2UYSU"
+        }
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Responsive website design displayed across multiple devices",
+        "caption": "Perfect display on desktop, tablet, and mobile",
+        "credit": {
+          "photographer": "Hal Gatewood",
+          "unsplashUrl": "https://unsplash.com/photos/tZc3vjPCk-Q"
+        }
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Development team collaborating on website project",
+        "caption": "Collaborative development process",
+        "credit": {
+          "photographer": "Marvin Meyer",
+          "unsplashUrl": "https://unsplash.com/photos/SYTO3xs06fU"
+        }
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Tuam Businesses Need Modern AI-Enhanced Websites",
+    "Intelligent Features That Set Your Website Apart",
+    "Our Proven Website Development Process",
+    "Success Stories: Websites That Transform Tuam Businesses",
+    "Website Development FAQs for Tuam Business Owners",
+    "Start Your Website Project in Tuam Today"
+  ],
+
+  "faq": [
+    {
+      "question": "Why should my Tuam business invest in AI website features?",
+      "answer": "AI features transform your website from a static brochure into an active sales tool. AI chatbots provide instant support when your Tuam business is closed, personalization shows each visitor the most relevant content (increasing conversions 20-40%), and smart features create better user experiences that keep people engaged longer. In competitive markets like Tuam, these advantages help you stand out and capture more business."
+    },
+    {
+      "question": "How much input do I have in the design process?",
+      "answer": "Complete input! We work collaboratively with Tuam business owners throughout design. You provide feedback on mockups, request revisions, and approve each design phase before we proceed. It's your website—we ensure it perfectly represents your brand while incorporating our expertise in conversion-focused design."
+    },
+    {
+      "question": "Can you redesign my existing website or do I need to start from scratch?",
+      "answer": "We can do either! If your current site has good foundational content, we can redesign with a fresh look and AI features. If your site is outdated or built on old technology, starting fresh is often more cost-effective and delivers better results. We evaluate your current site and recommend the best approach for your Tuam business."
+    },
+    {
+      "question": "What platform do you build websites on?",
+      "answer": "We choose platforms based on your needs. For flexibility and advanced AI features, we use React/Next.js. For ease of content management, WordPress is excellent. For e-commerce, we use Shopify or WooCommerce. For Tuam businesses, we recommend the platform that best balances functionality, ease of use, and cost-effectiveness for your specific requirements."
+    },
+    {
+      "question": "Will my website be secure and protect customer data?",
+      "answer": "Absolutely. We implement SSL certificates (HTTPS), secure hosting, regular security updates, and GDPR-compliant data handling. AI chatbots are configured to protect customer privacy. For e-commerce sites, we implement PCI-compliant payment processing. Security is non-negotiable for Tuam businesses handling customer information."
+    },
+    {
+      "question": "Can you help with ongoing website maintenance and updates?",
+      "answer": "Yes! We offer monthly maintenance packages covering security updates, backups, performance monitoring, content updates, AI chatbot improvements, and technical support. Many Tuam businesses prefer ongoing support to ensure their website stays secure, fast, and optimized. Packages start at €199/month depending on site complexity."
+    },
+    {
+      "question": "How do you ensure my website loads fast?",
+      "answer": "Speed is priority. We use modern development frameworks, optimize all images and videos, implement lazy loading, use content delivery networks (CDNs), minimize code, and configure caching. We target 90+ Google PageSpeed scores. For Tuam businesses, fast loading means better user experience, higher search rankings, and more conversions."
+    },
+    {
+      "question": "What if I need changes after the website launches?",
+      "answer": "30 days of post-launch support is included for adjustments and fixes. After that, we offer hourly support or monthly packages. Most Tuam clients choose a maintenance package that includes monthly content updates, ongoing AI optimization, and technical support—providing peace of mind and ensuring their website evolves with their business."
+    }
+  ],
+
+  "keywords": [
+    "website development",
+    "web design",
+    "AI website",
+    "responsive design",
+    "e-commerce website",
+    "custom web development",
+    "mobile website"
+  ],
+  "localKeywords": [
+    "website development Tuam",
+    "web design Tuam",
+    "Tuam web developer",
+    "AI website Tuam",
+    "Tuam web design",
+    "website Galway",
+    "web services Tuam"
+  ],
+
+  "ctaPhone": "+353 91 123 4567",
+  "ctaText": "Schedule Free Website Consultation",
+  "ctaSecondary": "Get Your Custom Quote"
+}

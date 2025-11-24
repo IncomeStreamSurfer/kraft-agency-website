@@ -1,0 +1,287 @@
+// Prisma Schema for Kraft Agency
+// AI Digital Marketing Agency serving Galway/Oranmore, Ireland
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// Contact form submissions from website
+model ContactForm {
+  id          String   @id @default(cuid())
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  // Contact Information
+  name        String
+  email       String
+  phone       String?
+  company     String?  // Business name
+
+  // Service Interest
+  service     String   // Which service they're interested in (e.g., "SEO", "Social Media Marketing")
+  location    String   // Which location page they came from
+
+  // Message
+  message     String   @db.Text
+
+  // Metadata
+  sourceUrl   String?  // Which page they submitted from
+  ipAddress   String?
+  userAgent   String?
+  referrer    String?  // Where they came from before landing on site
+
+  // Lead Status & Management
+  status      String   @default("new") // new, contacted, qualified, proposal-sent, won, lost
+  priority    String   @default("medium") // low, medium, high, urgent
+  assignedTo  String?  // Team member handling this lead
+  notes       String?  @db.Text
+
+  // Follow-up tracking
+  lastContactedAt DateTime?
+  nextFollowUp    DateTime?
+
+  @@index([createdAt])
+  @@index([status])
+  @@index([service])
+  @@index([location])
+  @@index([priority])
+  @@map("contact_forms")
+}
+
+// Quote/Estimate Requests
+model QuoteRequest {
+  id            String   @id @default(cuid())
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  // Contact Information
+  name          String
+  email         String
+  phone         String
+  company       String?
+
+  // Service Details
+  service       String   // Main service requested
+  additionalServices String[] // Array of additional services
+  location      String
+
+  // Project Details
+  budget        String?  // e.g., "5000-10000", "10000+", "Not sure"
+  urgency       String?  // immediate, this-week, this-month, flexible
+  projectScope  String?  @db.Text
+  currentWebsite String? // Their existing website URL
+
+  // Timeline
+  preferredStartDate DateTime?
+  projectDuration    String?  // e.g., "1-3 months", "3-6 months"
+
+  // Business Context
+  industryType       String?  // e.g., "Restaurant", "Retail", "Professional Services"
+  targetAudience     String?
+  currentMarketing   String?  @db.Text // What they're currently doing
+
+  // Metadata
+  sourceUrl     String?
+  ipAddress     String?
+  userAgent     String?
+
+  // Status & Management
+  status        String   @default("pending") // pending, reviewed, quoted, accepted, declined
+  quoteAmount   Decimal?  @db.Decimal(10, 2)
+  quoteSentAt   DateTime?
+  assignedTo    String?
+  notes         String?   @db.Text
+
+  @@index([createdAt])
+  @@index([status])
+  @@index([urgency])
+  @@index([service])
+  @@map("quote_requests")
+}
+
+// Callback Requests (Quick response for urgent inquiries)
+model CallbackRequest {
+  id              String   @id @default(cuid())
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  // Contact Information
+  name            String
+  phone           String
+  email           String?
+
+  // Callback Preferences
+  bestTimeToCall  String?  // morning, afternoon, evening, anytime
+  timezone        String?  // User's timezone
+
+  // Context
+  service         String?  // Which service they're interested in
+  location        String?
+  urgency         String   @default("normal") // normal, urgent
+  notes           String?  @db.Text
+
+  // Metadata
+  sourceUrl       String?
+
+  // Status
+  status          String   @default("pending") // pending, called, completed, no-answer
+  calledAt        DateTime?
+  calledBy        String?  // Team member who made the call
+  callNotes       String?  @db.Text
+  followUpNeeded  Boolean  @default(false)
+
+  @@index([createdAt])
+  @@index([status])
+  @@index([urgency])
+  @@map("callback_requests")
+}
+
+// Newsletter/Blog Email Subscribers
+model EmailSubscriber {
+  id              String   @id @default(cuid())
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  // Subscriber Information
+  email           String   @unique
+  name            String?
+  company         String?
+  location        String?  // Which location they're from
+
+  // Subscription Preferences
+  subscribed      Boolean  @default(true)
+  subscribedAt    DateTime @default(now())
+  unsubscribedAt  DateTime?
+
+  // Interests (for segmentation)
+  interests       String[] // e.g., ["SEO", "Social Media", "Content Marketing"]
+
+  // Engagement Tracking
+  lastEmailSent   DateTime?
+  lastEmailOpened DateTime?
+  emailsSent      Int      @default(0)
+  emailsOpened    Int      @default(0)
+
+  // Source
+  sourceUrl       String?  // Where they subscribed from
+
+  @@index([subscribed])
+  @@index([createdAt])
+  @@map("email_subscribers")
+}
+
+// Page View Analytics (for tracking engagement)
+model PageView {
+  id            String   @id @default(cuid())
+  createdAt     DateTime @default(now())
+
+  // Page Information
+  pageUrl       String
+  pageTitle     String?
+  pageType      String   // home, service, location, service-location, about, contact, blog
+
+  // Service/Location Context
+  service       String?
+  location      String?
+
+  // Visitor Information
+  ipAddress     String?
+  userAgent     String?
+  referrer      String?  // Where they came from
+  country       String?
+  city          String?
+
+  // Session Tracking
+  sessionId     String?
+  isNewVisitor  Boolean  @default(true)
+
+  // Engagement
+  timeOnPage    Int?     // Seconds spent on page
+  scrollDepth   Int?     // Percentage scrolled (0-100)
+
+  @@index([createdAt])
+  @@index([pageType])
+  @@index([service])
+  @@index([location])
+  @@index([sessionId])
+  @@map("page_views")
+}
+
+// Lead Source Tracking (where leads came from)
+model LeadSource {
+  id              String   @id @default(cuid())
+  createdAt       DateTime @default(now())
+
+  // Source Information
+  source          String   // google, facebook, linkedin, instagram, direct, referral, email
+  medium          String?  // organic, cpc, social, email, referral
+  campaign        String?  // Campaign name
+
+  // UTM Parameters
+  utmSource       String?
+  utmMedium       String?
+  utmCampaign     String?
+  utmTerm         String?
+  utmContent      String?
+
+  // Associated Lead
+  leadType        String   // contact, quote, callback
+  leadId          String   // ID of the associated lead
+
+  // Conversion Data
+  convertedAt     DateTime @default(now())
+  landingPage     String?
+
+  @@index([source])
+  @@index([createdAt])
+  @@index([leadType])
+  @@map("lead_sources")
+}
+
+// Consultation Bookings (for scheduling strategy calls)
+model ConsultationBooking {
+  id              String   @id @default(cuid())
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  // Contact Information
+  name            String
+  email           String
+  phone           String
+  company         String?
+
+  // Booking Details
+  consultationType String  // free-consultation, strategy-session, technical-audit
+  preferredDate    DateTime
+  alternateDate    DateTime?
+  duration         Int      @default(30) // minutes
+
+  // Meeting Details
+  meetingType      String   @default("video") // video, phone, in-person
+  meetingUrl       String?  // Zoom/Google Meet link
+
+  // Context
+  service          String?
+  challenges       String?  @db.Text // What challenges they're facing
+  goals            String?  @db.Text // What they want to achieve
+
+  // Status
+  status           String   @default("pending") // pending, confirmed, completed, cancelled, no-show
+  confirmedAt      DateTime?
+  completedAt      DateTime?
+  cancelledAt      DateTime?
+
+  // Follow-up
+  notes            String?  @db.Text
+  followUpNeeded   Boolean  @default(false)
+
+  @@index([createdAt])
+  @@index([status])
+  @@index([preferredDate])
+  @@map("consultation_bookings")
+}

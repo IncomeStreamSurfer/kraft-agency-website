@@ -1,0 +1,186 @@
+{
+  "id": "technical-seo-audits-tuam",
+  "service": "Technical SEO Audits",
+  "serviceSlug": "technical-seo-audits",
+  "location": "Tuam",
+  "locationSlug": "tuam",
+  "serviceNiche": "AI Digital Marketing Agency",
+
+  "pageTitle": "Technical SEO Audits Tuam - Comprehensive Website Analysis | Kraft Agency",
+  "metaDescription": "Expert technical SEO audits in Tuam. Find and fix critical website issues affecting your Google rankings. Detailed analysis with step-by-step implementation guide.",
+  "heroHeadline": "Technical SEO Audits in Tuam",
+  "heroSubheadline": "Find Hidden Issues • Improve Site Performance • Dominate Local Search",
+
+  "description": "Kraft Agency provides in-depth technical SEO audits for Tuam businesses, revealing the hidden technical barriers preventing your website from achieving top rankings in Google search results. Our audits go beyond surface-level analysis to examine site architecture, crawl efficiency, mobile optimization, page speed, schema markup, and dozens of other critical factors that search engines use to evaluate and rank your website.\n\nTuam businesses often invest in great content and design but struggle with rankings because technical issues lurk beneath the surface. Slow-loading pages frustrate users and search engines alike. Broken internal links create dead ends for crawlers. Missing schema markup means your site won't appear in rich results. Improper mobile optimization loses you visibility with smartphone users—which now represent over 60% of searches in Ireland. Our technical audits identify all these issues and more, providing a clear, prioritized roadmap to technical excellence.\n\nWhat sets Kraft Agency apart for Tuam businesses is our practical, results-focused approach. We don't just hand you a 100-page report filled with technical jargon. We explain each issue in plain English, show you why it matters for your Tuam business specifically, and provide step-by-step guidance for implementation. Whether you have an in-house developer or need our team to handle fixes, we ensure every identified issue gets resolved correctly.",
+
+  "shortDescription": "Professional technical SEO audits for Tuam businesses. Detailed website analysis uncovering issues that prevent top rankings, with practical fixes that deliver measurable improvements.",
+
+  "benefits": [
+    "Complete technical analysis of your entire website",
+    "Identify and fix Core Web Vitals issues",
+    "Improve mobile usability and page experience",
+    "Fix crawl errors and indexation problems",
+    "Optimize site structure and navigation",
+    "Implement advanced schema markup",
+    "Eliminate duplicate content and canonicalization issues",
+    "Actionable roadmap with priority rankings"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Deep-Dive Technical Crawl & Analysis",
+      "description": "Using enterprise-grade SEO tools and AI-powered analysis, we crawl every page of your website examining over 200 technical factors. We analyze server responses, page speed metrics, mobile-friendliness, JavaScript rendering, XML sitemaps, robots.txt configuration, and much more."
+    },
+    {
+      "step": 2,
+      "title": "Local Competitor Technical Comparison",
+      "description": "We audit your top-ranking Tuam competitors' websites to benchmark your technical performance against theirs. This reveals specific opportunities where technical improvements can help you outrank local competition."
+    },
+    {
+      "step": 3,
+      "title": "Detailed Report with Visual Documentation",
+      "description": "You receive a comprehensive audit report documenting every issue found, complete with screenshots, code examples, and before/after illustrations. Issues are categorized by severity (critical, high, medium, low) and estimated implementation effort."
+    },
+    {
+      "step": 4,
+      "title": "Implementation Plan & Developer Handoff",
+      "description": "We create a prioritized implementation timeline with quick wins identified first. If you have developers, we provide technical specifications they can follow. If not, we offer implementation services to ensure all fixes are properly executed."
+    },
+    {
+      "step": 5,
+      "title": "Verification Testing & Performance Monitoring",
+      "description": "After fixes are implemented, we re-test everything to verify improvements. We monitor key technical metrics monthly, tracking how improvements translate into better rankings, more traffic, and increased conversions for your Tuam business."
+    }
+  ],
+
+  "pricingInfo": "Technical SEO audits are customized based on website complexity. Small Tuam business websites (under 100 pages) start at €850 for comprehensive analysis. Medium sites (100-500 pages) range from €1,500-€2,500. Large or e-commerce sites (500+ pages) from €2,500-€4,500. Implementation assistance available from €150/hour or fixed-price packages.",
+
+  "serviceArea": "Tuam, Milltown, Dunmore, Headford, Claregalway, and all North Galway areas",
+  "availability": "Monday-Friday 9am-6pm. Audit turnaround 7-10 business days. Rush audits available for urgent situations.",
+
+  "qualifications": [
+    "Google Search Console & Analytics Certified",
+    "Certified Technical SEO Specialists",
+    "Core Web Vitals Optimization Experts",
+    "Semrush & Ahrefs Platform Certified",
+    "International SEO Consultant Organization Members"
+  ],
+  "yearsExperience": "10+ years in technical SEO, extensive experience with Irish business websites",
+  "guarantees": [
+    "Audit covering 200+ technical ranking factors",
+    "Plain-English explanations with visual examples",
+    "Prioritized action plan by impact and effort",
+    "30 days of email support for clarifications",
+    "Satisfaction guarantee—if you're not happy, we'll make it right"
+  ],
+  "emergencyAvailable": false,
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Business team collaborating on technical SEO strategy and website analysis",
+      "caption": "Expert technical SEO audits for Tuam businesses",
+      "credit": {
+        "photographer": "You X Ventures",
+        "unsplashUrl": "https://unsplash.com/photos/Oalh2MojUuk"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Analytics dashboard showing website performance and SEO metrics",
+        "caption": "Comprehensive analysis of your website's technical health",
+        "credit": {
+          "photographer": "Luke Chesser",
+          "unsplashUrl": "https://unsplash.com/photos/JKUTrJ4vK00"
+        }
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Person analyzing website data on smartphone showing mobile optimization",
+        "caption": "Mobile-first optimization for better user experience",
+        "credit": {
+          "photographer": "William Hook",
+          "unsplashUrl": "https://unsplash.com/photos/9e9PD9blAto"
+        }
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1457305237443-44c3d5a30b89?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dual monitors showing website code and development work",
+        "caption": "Professional implementation of technical SEO fixes",
+        "credit": {
+          "photographer": "Farzad",
+          "unsplashUrl": "https://unsplash.com/photos/p-xSl33Wxyc"
+        }
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Tuam Businesses Need Technical SEO Audits",
+    "What Makes Kraft Agency's Technical Audits Different",
+    "Critical Technical Issues We Uncover and Fix",
+    "The Technical SEO Audit Process Explained",
+    "Technical SEO Questions from Tuam Business Owners",
+    "Schedule Your Technical SEO Audit in Tuam"
+  ],
+
+  "faq": [
+    {
+      "question": "How do I know if my Tuam business website needs a technical SEO audit?",
+      "answer": "Common signs include: declining organic traffic despite regular content updates, pages not appearing in Google search results, slow page load times, high bounce rates, difficulty getting indexed, or ranking well on desktop but poorly on mobile. Even if your site seems fine, Google's algorithm updates constantly—an annual audit ensures you're not falling behind Tuam competitors."
+    },
+    {
+      "question": "What's the ROI of fixing technical SEO issues?",
+      "answer": "Technical SEO improvements often deliver the highest ROI of any marketing investment. We've seen Tuam businesses experience 40-100% traffic increases within 3 months of fixing critical technical issues. Better rankings = more visibility = more customers. Plus, technical improvements enhance user experience, which increases conversion rates even from existing traffic."
+    },
+    {
+      "question": "Can't I just use free SEO audit tools online?",
+      "answer": "Free tools provide basic insights but miss nuanced issues that require human expertise. They can't interpret context, prioritize fixes for your specific Tuam business goals, or provide implementation guidance. Our audits combine advanced paid tools with AI analysis and expert review—catching issues free tools miss and delivering actionable recommendations, not just data."
+    },
+    {
+      "question": "How technical is the audit report? Will I understand it?",
+      "answer": "While we examine highly technical aspects of your website, the audit report is written for business owners, not developers. We explain every issue in plain English, why it matters for your Tuam business, and what it's costing you in lost rankings and revenue. Technical specifications for developers are included in separate implementation documents."
+    },
+    {
+      "question": "What if my website is on WordPress, Shopify, or Wix?",
+      "answer": "We audit websites on all platforms—WordPress, Shopify, Wix, Squarespace, custom builds, and more. Each platform has unique technical considerations and limitations. Our audit takes your platform into account, recommending fixes that are actually possible to implement and providing platform-specific guidance for Tuam businesses."
+    },
+    {
+      "question": "How long before I see results after implementing audit recommendations?",
+      "answer": "Timeline varies by issue severity and fix complexity. Critical issues like indexation errors or broken sitemaps can show improvement within days. Core Web Vitals and page speed improvements typically show results in 2-4 weeks. Structural improvements may take 1-3 months as Google re-crawls and re-evaluates your site. We provide expected timelines for each category of fixes."
+    },
+    {
+      "question": "Do you provide ongoing technical SEO monitoring or just one-time audits?",
+      "answer": "We offer both! One-time audits are perfect for Tuam businesses wanting to fix existing issues. Monthly monitoring packages are ideal for competitive industries or actively growing businesses—we continuously monitor technical health, alert you to new issues immediately, and ensure your site stays technically optimized as algorithms and best practices evolve."
+    },
+    {
+      "question": "Can technical SEO help with local search rankings in Tuam?",
+      "answer": "Absolutely! Local search rankings depend heavily on technical factors like mobile optimization, page speed, schema markup (especially LocalBusiness schema), proper NAP (Name, Address, Phone) implementation, and location pages structure. For Tuam businesses competing locally, technical SEO often provides the competitive edge needed to dominate 'near me' searches and Google Map Pack results."
+    }
+  ],
+
+  "keywords": [
+    "technical SEO audit",
+    "website technical analysis",
+    "SEO audit services",
+    "technical SEO consultant",
+    "website health check",
+    "site audit report",
+    "technical optimization"
+  ],
+  "localKeywords": [
+    "technical SEO audit Tuam",
+    "SEO services Tuam",
+    "website audit Tuam",
+    "Tuam SEO consultant",
+    "SEO expert Tuam",
+    "technical SEO Galway",
+    "Tuam website optimization"
+  ],
+
+  "ctaPhone": "+353 91 123 4567",
+  "ctaText": "Request Your Free SEO Analysis",
+  "ctaSecondary": "Get Full Audit Quote"
+}

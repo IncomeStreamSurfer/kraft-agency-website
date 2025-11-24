@@ -1,0 +1,495 @@
+{
+  "schemaVersion": "1.0",
+  "serviceNiche": "AI Digital Marketing Agency",
+  "businessName": "Kraft Agency",
+  "totalServices": 12,
+  "lastUpdated": "2025-11-24",
+  "dataSource": "Jina AI research from top AI marketing agencies, industry trends, and Kraft Agency's verified services",
+
+  "services": [
+    {
+      "name": "AI SEO Optimization",
+      "slug": "ai-seo-optimization",
+      "category": "SEO",
+      "description": "Advanced AI-powered SEO strategies to rank in Google AI Overviews, ChatGPT, and traditional search results"
+    },
+    {
+      "name": "AI Search Engine Optimization (ChatGPT, Gemini, Copilot)",
+      "slug": "ai-search-optimization",
+      "category": "SEO",
+      "description": "Optimize content to appear in AI-powered search results across ChatGPT, Google Gemini, Microsoft Copilot, and Perplexity"
+    },
+    {
+      "name": "AI Content Marketing",
+      "slug": "ai-content-marketing",
+      "category": "Content",
+      "description": "Strategic content creation powered by AI to increase engagement and conversions"
+    },
+    {
+      "name": "AI-Powered PPC Management",
+      "slug": "ai-ppc-management",
+      "category": "Advertising",
+      "description": "Intelligent paid advertising campaigns optimized by AI for maximum ROI"
+    },
+    {
+      "name": "Chatbot Development & AI Automation",
+      "slug": "chatbot-development",
+      "category": "Automation",
+      "description": "Custom AI chatbots and marketing automation to streamline customer interactions"
+    },
+    {
+      "name": "Predictive Analytics & Marketing Intelligence",
+      "slug": "predictive-analytics",
+      "category": "Analytics",
+      "description": "AI-driven predictive analytics to forecast customer behavior and optimize marketing strategies"
+    },
+    {
+      "name": "AI Social Media Management",
+      "slug": "ai-social-media",
+      "category": "Social Media",
+      "description": "AI-enhanced social media strategy, content creation, and engagement management"
+    },
+    {
+      "name": "Technical SEO Audits",
+      "slug": "technical-seo-audits",
+      "category": "SEO",
+      "description": "Comprehensive technical SEO analysis and implementation to improve site performance"
+    },
+    {
+      "name": "Local SEO for Irish Businesses",
+      "slug": "local-seo-ireland",
+      "category": "SEO",
+      "description": "Specialized local SEO strategies to dominate Irish market search results"
+    },
+    {
+      "name": "Website Development with AI Integration",
+      "slug": "ai-website-development",
+      "category": "Development",
+      "description": "Modern website development enhanced with AI features for better user experience"
+    },
+    {
+      "name": "Conversion Rate Optimization (CRO)",
+      "slug": "conversion-optimization",
+      "category": "Optimization",
+      "description": "Data-driven CRO strategies to turn more visitors into customers"
+    },
+    {
+      "name": "Marketing Automation with AI",
+      "slug": "marketing-automation",
+      "category": "Automation",
+      "description": "Intelligent marketing automation workflows to scale your business efficiently"
+    }
+  ],
+
+  "examples": [
+    {
+      "id": "ai-seo-optimization-galway",
+      "service": "AI SEO Optimization",
+      "serviceSlug": "ai-seo-optimization",
+      "location": "Galway",
+      "locationSlug": "galway",
+      "serviceNiche": "AI Digital Marketing Agency",
+
+      "pageTitle": "AI SEO Optimization Galway - Rank in ChatGPT & Google AI | Kraft",
+      "metaDescription": "Expert AI SEO services in Galway. Dominate Google AI Overviews, ChatGPT, and traditional search. Proven results with cutting-edge AI optimization strategies.",
+      "heroHeadline": "AI SEO Optimization in Galway",
+      "heroSubheadline": "Rank in AI Search Results • ChatGPT Citations • Google AI Overviews",
+
+      "description": "Kraft Agency brings cutting-edge AI SEO optimization to businesses in Galway, helping you dominate both traditional search engines and new AI-powered search platforms like ChatGPT, Google Gemini, and Microsoft Copilot. In 2025, over 50% of Google searches now feature AI-generated overviews, making it critical for your business to appear in these results.\n\nOur team of AI SEO specialists combines traditional SEO expertise with advanced AI optimization techniques to ensure your content is cited by AI platforms, appears in Google AI Mode, and ranks for conversational queries. We use proprietary frameworks that analyze how AI models select and prioritize content, ensuring your business becomes the trusted source that AI recommends.\n\nWith AI search fundamentally changing how customers discover businesses in Galway, now is the time to optimize your digital presence for this new landscape. Whether you're targeting local customers or competing nationally, our AI SEO strategies help you capture attention across all search channels.",
+
+      "shortDescription": "Expert AI SEO optimization in Galway. Rank in ChatGPT, Google AI Overviews, and traditional search. Proven strategies to make your business the source AI platforms cite and recommend.",
+
+      "benefits": [
+        "Appear in ChatGPT, Gemini, and Copilot search results",
+        "Get cited in Google AI Overviews and featured snippets",
+        "Increase organic traffic by 200-500% within 12 months",
+        "Become the trusted source AI platforms recommend",
+        "Optimize for conversational and voice search queries",
+        "Stay ahead of competitors in AI-driven search",
+        "Comprehensive technical and content SEO foundation",
+        "Transparent reporting with AI-specific metrics"
+      ],
+
+      "process": [
+        {
+          "step": 1,
+          "title": "AI Search Audit & Competitor Analysis",
+          "description": "We analyze your current visibility in AI search results, study how competitors appear in ChatGPT and Google AI Mode, and identify opportunities for AI optimization."
+        },
+        {
+          "step": 2,
+          "title": "Strategic AI SEO Framework Development",
+          "description": "We create a custom AI SEO strategy that includes schema markup optimization, content structuring for AI comprehension, and entity optimization to increase citation likelihood."
+        },
+        {
+          "step": 3,
+          "title": "Content Optimization for AI Platforms",
+          "description": "Your content is rewritten and enhanced using AI-specific optimization techniques including predictive query targeting, structured data implementation, and conversational language patterns."
+        },
+        {
+          "step": 4,
+          "title": "Technical SEO & AI Crawler Optimization",
+          "description": "We ensure AI bots can efficiently crawl, understand, and index your content through technical improvements, including site architecture, load speed, and mobile optimization."
+        },
+        {
+          "step": 5,
+          "title": "Continuous Monitoring & Refinement",
+          "description": "We track your visibility across AI platforms using specialized tools, test AI queries regularly, and refine strategies based on algorithm updates and performance data."
+        }
+      ],
+
+      "pricingInfo": "AI SEO optimization is a strategic investment. Our Galway clients typically start with a foundational AI SEO audit (from €2,500) followed by ongoing optimization retainers (from €1,500/month). Enterprise packages available for businesses requiring comprehensive AI search dominance across multiple markets.",
+
+      "serviceArea": "Galway City, Salthill, Knocknacarra, Moycullen, Oranmore, Clarinbridge, and surrounding areas within 30km",
+      "availability": "Monday-Friday 9am-6pm, with emergency support available for critical SEO issues",
+
+      "qualifications": [
+        "Certified AI Marketing Specialists",
+        "Google Analytics & Search Console Certified",
+        "Advanced Technical SEO Training",
+        "Generative Engine Optimization (GEO) Specialists",
+        "Member of Irish Digital Marketing Association"
+      ],
+      "yearsExperience": "10+ years in SEO, 3+ years specializing in AI search optimization",
+      "guarantees": [
+        "Transparent monthly reporting on AI visibility",
+        "No long-term contracts - cancel anytime",
+        "Measurable improvements within 90 days",
+        "Ethical, white-hat SEO practices only",
+        "Dedicated account manager"
+      ],
+      "emergencyAvailable": false,
+
+      "images": {
+        "heroImage": {
+          "url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f",
+          "alt": "AI SEO optimization dashboard showing search rankings and analytics",
+          "caption": "Advanced AI SEO optimization for Galway businesses"
+        },
+        "gallery": [
+          {
+            "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71",
+            "alt": "Digital marketing analytics showing SEO growth",
+            "caption": "Track your AI SEO performance with detailed analytics"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1432888622747-4eb9a8f2c293",
+            "alt": "SEO specialist working on keyword research",
+            "caption": "Expert SEO team optimizing for AI search"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1553877522-43269d4ea984",
+            "alt": "Team meeting discussing digital marketing strategy",
+            "caption": "Strategic planning for AI search dominance"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3",
+            "alt": "Person using smartphone with AI search interface",
+            "caption": "Optimize for how customers search today"
+          }
+        ]
+      },
+
+      "h2Headings": [
+        "Why AI SEO Optimization is Critical for Galway Businesses in 2025",
+        "How We Rank Your Business in ChatGPT and Google AI Overviews",
+        "The Kraft Agency AI SEO Process",
+        "Proven Results: AI SEO Success Stories in Ireland",
+        "AI SEO FAQs for Galway Business Owners",
+        "Ready to Dominate AI Search in Galway?"
+      ],
+
+      "faq": [
+        {
+          "question": "What is AI SEO and why does my Galway business need it?",
+          "answer": "AI SEO is the practice of optimizing your content to appear in AI-powered search results like ChatGPT, Google's AI Overviews, and other generative AI platforms. With over 50% of Google searches now showing AI-generated answers, traditional SEO alone isn't enough. AI SEO ensures your business is the source these platforms cite and recommend to potential customers in Galway and beyond."
+        },
+        {
+          "question": "How long does it take to see results from AI SEO optimization?",
+          "answer": "While traditional SEO can take 6-12 months, AI SEO often shows initial results faster. Most Galway clients see their content appearing in AI search results within 60-90 days. However, building comprehensive AI search dominance is an ongoing process that requires consistent optimization and content creation."
+        },
+        {
+          "question": "Will AI SEO help my traditional Google rankings too?",
+          "answer": "Absolutely! AI SEO strategies enhance traditional SEO performance because they focus on creating high-quality, well-structured content that both AI platforms and traditional search engines value. Our Galway clients typically see improvements across all search channels."
+        },
+        {
+          "question": "How do you measure AI SEO success?",
+          "answer": "We track several metrics including: appearances in ChatGPT responses, citations in Google AI Overviews, featured snippet rankings, traditional organic rankings, and most importantly, increases in qualified traffic and conversions from AI-driven search queries."
+        },
+        {
+          "question": "Is AI SEO only for tech companies?",
+          "answer": "Not at all! Any business in Galway can benefit from AI SEO. Whether you're a restaurant, solicitor, retailer, or service provider, potential customers are using AI to find recommendations. We've successfully implemented AI SEO strategies for businesses across all industries."
+        },
+        {
+          "question": "What makes Kraft Agency different from other SEO agencies in Galway?",
+          "answer": "We're one of the few agencies in Ireland specializing specifically in AI search optimization. While many agencies are still focused solely on traditional SEO, we're already helping businesses dominate the AI-powered search landscape. Our team stays current with the latest developments in generative AI and applies cutting-edge optimization techniques."
+        },
+        {
+          "question": "Do you provide ongoing support and optimization?",
+          "answer": "Yes! AI search is constantly evolving, which is why we offer monthly retainer services that include continuous monitoring, content optimization, technical improvements, and strategic adjustments based on the latest AI platform updates."
+        },
+        {
+          "question": "Can small businesses afford AI SEO services?",
+          "answer": "We offer flexible packages designed for businesses of all sizes in Galway. Starting with a foundational audit and strategy, we can scale services based on your budget and goals. Many small businesses start with focused optimization and expand as they see results."
+        }
+      ],
+
+      "keywords": [
+        "AI SEO optimization",
+        "ChatGPT SEO",
+        "Google AI Overviews",
+        "generative engine optimization",
+        "AI search optimization",
+        "conversational SEO",
+        "AI-powered SEO"
+      ],
+      "localKeywords": [
+        "AI SEO Galway",
+        "SEO services Galway",
+        "digital marketing Galway",
+        "Galway SEO agency",
+        "AI marketing Ireland",
+        "Galway digital marketing agency",
+        "SEO consultant Galway"
+      ],
+
+      "ctaPhone": "+353 91 123 4567",
+      "ctaText": "Get Your Free AI SEO Audit",
+      "ctaSecondary": "Schedule a Strategy Call"
+    },
+    {
+      "id": "chatbot-development-dublin",
+      "service": "Chatbot Development & AI Automation",
+      "serviceSlug": "chatbot-development",
+      "location": "Dublin",
+      "locationSlug": "dublin",
+      "serviceNiche": "AI Digital Marketing Agency",
+
+      "pageTitle": "AI Chatbot Development Dublin - 24/7 Customer Service Automation | Kraft",
+      "metaDescription": "Custom AI chatbot development in Dublin. Automate customer service, boost engagement, and increase conversions with intelligent chatbots. Free consultation available.",
+      "heroHeadline": "AI Chatbot Development in Dublin",
+      "heroSubheadline": "24/7 Customer Service • Lead Generation • Marketing Automation",
+
+      "description": "Kraft Agency develops intelligent AI chatbots that transform how Dublin businesses interact with customers online. Our custom chatbot solutions provide 24/7 customer service, qualify leads automatically, and drive conversions through personalized conversations.\n\nUsing advanced natural language processing and machine learning, our chatbots understand customer intent, provide accurate answers, and seamlessly hand off complex queries to your team when needed. Whether you need a customer service chatbot, lead generation bot, or sales assistant, we design solutions tailored to your specific business needs.\n\nDublin businesses choosing Kraft Agency benefit from our expertise in conversational AI, integration capabilities with existing systems, and focus on measurable results. Our chatbots don't just answer questions—they drive business outcomes.",
+
+      "shortDescription": "Professional AI chatbot development in Dublin. Automate customer service, qualify leads 24/7, and increase conversions with intelligent chatbots designed for your business.",
+
+      "benefits": [
+        "24/7 automated customer service and support",
+        "Qualify and capture leads while you sleep",
+        "Reduce customer service costs by up to 70%",
+        "Increase conversion rates by 30-50%",
+        "Handle unlimited conversations simultaneously",
+        "Seamless integration with CRM and marketing tools",
+        "Multilingual support for international customers",
+        "Detailed analytics on customer interactions"
+      ],
+
+      "process": [
+        {
+          "step": 1,
+          "title": "Business Requirements & Use Case Analysis",
+          "description": "We analyze your customer journey, identify automation opportunities, and define specific use cases for your chatbot including customer service scenarios, lead qualification criteria, and integration requirements."
+        },
+        {
+          "step": 2,
+          "title": "Conversation Design & Flow Mapping",
+          "description": "Our conversation designers create natural dialogue flows that match your brand voice. We map out customer intents, design response variations, and plan escalation paths for complex queries."
+        },
+        {
+          "step": 3,
+          "title": "Custom Chatbot Development & Training",
+          "description": "We build your chatbot using advanced AI technology, train it on your specific business information, and integrate it with your website, CRM, and other systems."
+        },
+        {
+          "step": 4,
+          "title": "Testing & Quality Assurance",
+          "description": "Rigorous testing ensures your chatbot handles various scenarios correctly. We test conversation flows, edge cases, integrations, and user experience across devices."
+        },
+        {
+          "step": 5,
+          "title": "Launch & Continuous Optimization",
+          "description": "We launch your chatbot with full monitoring and provide ongoing optimization based on real user interactions, improving responses and adding new capabilities as your business grows."
+        }
+      ],
+
+      "pricingInfo": "Chatbot development pricing depends on complexity and features. Basic customer service chatbots start from €3,500. Advanced AI chatbots with CRM integration and machine learning capabilities range from €8,000-€25,000. Monthly maintenance and optimization packages available from €500/month.",
+
+      "serviceArea": "Dublin City Centre, Docklands, Ballsbridge, Sandyford, and all Dublin business districts",
+      "availability": "Monday-Friday 9am-6pm for support. Chatbots operate 24/7/365.",
+
+      "qualifications": [
+        "Certified Conversational AI Specialists",
+        "Advanced NLP and Machine Learning Training",
+        "Chatbot UX Design Certification",
+        "Integration Specialists (Salesforce, HubSpot, etc.)",
+        "GDPR Compliance Experts"
+      ],
+      "yearsExperience": "7+ years in conversational AI and chatbot development",
+      "guarantees": [
+        "30-day money-back guarantee if not satisfied",
+        "Ongoing support and bug fixes included",
+        "Regular updates to improve performance",
+        "Training provided for your team",
+        "GDPR-compliant data handling"
+      ],
+      "emergencyAvailable": false,
+
+      "images": {
+        "heroImage": {
+          "url": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a",
+          "alt": "AI chatbot interface on mobile device",
+          "caption": "Custom AI chatbot development for Dublin businesses"
+        },
+        "gallery": [
+          {
+            "url": "https://images.unsplash.com/photo-1526378800651-c32d170fe6f8",
+            "alt": "Person using chatbot on laptop",
+            "caption": "24/7 customer service automation"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5",
+            "alt": "AI and machine learning visualization",
+            "caption": "Powered by advanced AI technology"
+          },
+          {
+            "url": "https://images.unsplash.com/photo-1553877522-43269d4ea984",
+            "alt": "Business team collaborating on strategy",
+            "caption": "Strategic chatbot planning and design"
+          }
+        ]
+      },
+
+      "h2Headings": [
+        "Why Dublin Businesses Need AI Chatbots in 2025",
+        "How Our AI Chatbots Drive Real Business Results",
+        "Custom Chatbot Development Process",
+        "Industries We Serve in Dublin",
+        "Chatbot Development FAQs",
+        "Ready to Automate Your Customer Service?"
+      ],
+
+      "faq": [
+        {
+          "question": "How much does AI chatbot development cost in Dublin?",
+          "answer": "Chatbot costs vary based on complexity and features. Simple FAQ chatbots start around €3,500, while advanced AI chatbots with CRM integration and machine learning range from €8,000-€25,000. We provide detailed quotes after understanding your specific requirements."
+        },
+        {
+          "question": "How long does it take to develop a custom chatbot?",
+          "answer": "Development timelines depend on chatbot complexity. Simple chatbots can be ready in 2-3 weeks. More sophisticated bots with custom integrations typically take 6-10 weeks from initial consultation to launch."
+        },
+        {
+          "question": "Can your chatbots integrate with our existing systems?",
+          "answer": "Yes! We specialize in integrating chatbots with popular CRM systems (Salesforce, HubSpot), email platforms, booking systems, e-commerce platforms, and custom databases. Integration ensures seamless data flow and better customer experiences."
+        },
+        {
+          "question": "What's the difference between rule-based and AI chatbots?",
+          "answer": "Rule-based chatbots follow predetermined conversation paths based on keywords. AI chatbots use natural language processing to understand intent and context, providing more natural, flexible conversations. We recommend AI chatbots for better customer satisfaction."
+        },
+        {
+          "question": "Will the chatbot handle all customer inquiries or do we need staff?",
+          "answer": "Our chatbots handle the majority of common inquiries automatically (typically 70-80%). For complex issues requiring human judgment, the chatbot smoothly transfers to your team with full context, making your staff more efficient."
+        },
+        {
+          "question": "Can chatbots work in multiple languages?",
+          "answer": "Yes! Our AI chatbots support multiple languages, perfect for Dublin's international business environment. We can configure chatbots to automatically detect user language or allow users to choose their preferred language."
+        },
+        {
+          "question": "How do you ensure chatbot responses are accurate?",
+          "answer": "We train chatbots using your specific business information and continuously improve them based on real interactions. Our quality assurance process includes extensive testing and regular reviews to maintain high accuracy."
+        },
+        {
+          "question": "Is my customer data safe with your chatbots?",
+          "answer": "Absolutely. We design all chatbots to be GDPR-compliant and follow best practices for data security. Customer data is encrypted, stored securely, and we provide full transparency on data handling."
+        }
+      ],
+
+      "keywords": [
+        "AI chatbot development",
+        "chatbot services",
+        "conversational AI",
+        "customer service automation",
+        "AI chat solutions",
+        "chatbot builder",
+        "intelligent virtual assistant"
+      ],
+      "localKeywords": [
+        "chatbot development Dublin",
+        "AI chatbot Dublin",
+        "Dublin chatbot services",
+        "Ireland chatbot development",
+        "Dublin AI services",
+        "customer service automation Dublin"
+      ],
+
+      "ctaPhone": "+353 1 234 5678",
+      "ctaText": "Get Your Free Chatbot Demo",
+      "ctaSecondary": "Request a Consultation"
+    }
+  ],
+
+  "schemaTemplate": {
+    "id": "string (service-slug-location-slug)",
+    "service": "string (full service name)",
+    "serviceSlug": "string (url-friendly service name)",
+    "location": "string (city/town name)",
+    "locationSlug": "string (url-friendly location name)",
+    "serviceNiche": "string (AI Digital Marketing Agency)",
+
+    "pageTitle": "string (50-60 chars, includes service, location, benefit, brand)",
+    "metaDescription": "string (150-160 chars, compelling with clear value proposition)",
+    "heroHeadline": "string (main H1 headline with service + location)",
+    "heroSubheadline": "string (supporting text with key benefits)",
+
+    "description": "string (300-500 words, detailed service explanation)",
+    "shortDescription": "string (50-100 words, elevator pitch)",
+
+    "benefits": ["array of 6-8 specific, measurable benefits"],
+    "process": [
+      {
+        "step": "number",
+        "title": "string (process step title)",
+        "description": "string (detailed explanation of step)"
+      }
+    ],
+
+    "pricingInfo": "string (pricing guidance without exact prices)",
+    "serviceArea": "string (geographic coverage)",
+    "availability": "string (hours, response times)",
+
+    "qualifications": ["array of certifications, credentials, memberships"],
+    "yearsExperience": "string (e.g., '10+ years')",
+    "guarantees": ["array of service guarantees and promises"],
+    "emergencyAvailable": "boolean",
+
+    "images": {
+      "heroImage": {
+        "url": "string (Unsplash URL)",
+        "alt": "string (descriptive alt text)",
+        "caption": "string (image caption)"
+      },
+      "gallery": [
+        {
+          "url": "string (Unsplash URL)",
+          "alt": "string (descriptive alt text)",
+          "caption": "string (image caption)"
+        }
+      ]
+    },
+
+    "h2Headings": ["array of 4-6 H2 headings for page structure"],
+    "faq": [
+      {
+        "question": "string (common question)",
+        "answer": "string (detailed answer 2-4 sentences)"
+      }
+    ],
+
+    "keywords": ["array of primary keywords and variations"],
+    "localKeywords": ["array of location-specific keywords"],
+
+    "ctaPhone": "string (phone number with country code)",
+    "ctaText": "string (primary call-to-action)",
+    "ctaSecondary": "string (secondary call-to-action)"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "id": "chatbot-development-galway-city",
+  "service": "Chatbot Development & AI Automation",
+  "serviceSlug": "chatbot-development",
+  "location": "Galway City",
+  "locationSlug": "galway-city",
+  "serviceNiche": "AI Digital Marketing Agency",
+
+  "pageTitle": "AI Chatbot Development Galway - 24/7 Customer Service Automation | Kraft",
+  "metaDescription": "Custom AI chatbot development in Galway City. Automate customer service, qualify leads 24/7, boost conversions. GDPR-compliant chatbots from Kraft Agency.",
+
+  "heroHeadline": "AI Chatbot Development in Galway City",
+  "heroSubheadline": "24/7 Customer Service • Lead Generation • Conversions on Autopilot",
+
+  "description": "Galway City businesses are transforming customer service and lead generation with AI chatbots from Kraft Agency. Imagine never missing a customer inquiry - even at 3am. Picture qualifying leads, booking appointments, answering FAQs, and guiding customers through your services automatically, 24 hours a day, 7 days a week. That's the power of intelligent chatbot automation.\n\nOur custom AI chatbots don't just answer questions - they understand natural language, provide personalized responses, integrate with your CRM and business systems, and actually drive measurable business results. Galway City businesses using our chatbots typically reduce customer service costs by 60-70% while simultaneously improving response times, customer satisfaction, and conversion rates.\n\nWe build chatbots for Galway City businesses across all industries - hotels that handle booking inquiries 24/7, service businesses that qualify leads while you sleep, retailers that guide customers through product selection, professional firms that schedule consultations automatically. Every chatbot is custom-designed for your specific business needs, trained on your information, and optimized to achieve your goals. Plus, all our chatbots are fully GDPR-compliant, ensuring your Galway customers' data is handled properly.",
+
+  "shortDescription": "Custom AI chatbot development for Galway City businesses. Automate customer service, capture leads 24/7, increase conversions, and reduce costs with intelligent chatbots.",
+
+  "benefits": [
+    "24/7 automated customer service and support",
+    "Qualify and capture leads even when you're closed",
+    "Reduce customer service costs by 60-70%",
+    "Increase conversion rates by 30-50%",
+    "Handle unlimited conversations simultaneously",
+    "Seamless integration with CRM and booking systems",
+    "GDPR-compliant data handling for Irish businesses",
+    "Detailed analytics on customer interactions and questions"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Business Analysis & Use Case Definition",
+      "description": "We analyze your Galway City business to identify the best chatbot use cases - customer service automation, lead qualification, appointment booking, product recommendations, or FAQ handling. We define specific goals and success metrics."
+    },
+    {
+      "step": 2,
+      "title": "Conversation Design & Flow Mapping",
+      "description": "Our conversation designers create natural dialogue flows that match your brand voice and serve your Galway customers effectively. We map out all likely customer intents, questions, and scenarios, designing responses that guide toward conversions."
+    },
+    {
+      "step": 3,
+      "title": "Custom Chatbot Development & Training",
+      "description": "We build your chatbot using advanced AI and natural language processing, train it on your business information, integrate it with your website and systems (CRM, booking software, databases), and ensure it handles Galway-specific questions effectively."
+    },
+    {
+      "step": 4,
+      "title": "Testing & Quality Assurance",
+      "description": "Rigorous testing ensures your chatbot handles various scenarios correctly. We test hundreds of conversation paths, edge cases, system integrations, and user experiences across devices to ensure smooth operation before launch."
+    },
+    {
+      "step": 5,
+      "title": "Launch, Monitoring & Continuous Improvement",
+      "description": "We launch your chatbot with full monitoring and analytics. Based on real user interactions, we continuously improve responses, add new capabilities, and optimize conversation flows to increase effectiveness over time."
+    }
+  ],
+
+  "pricingInfo": "Chatbot development pricing depends on complexity. Simple customer service chatbots for Galway City businesses start from €3,500. Advanced AI chatbots with CRM integration, lead qualification logic, and machine learning capabilities range from €7,000-€20,000. Monthly maintenance and optimization packages from €400/month ensure ongoing performance.",
+
+  "serviceArea": "Galway City Centre, Salthill, Knocknacarra, Renmore, and all Greater Galway business areas",
+  "availability": "Monday-Friday 9am-6pm for support. Your chatbot operates 24/7/365.",
+
+  "qualifications": [
+    "Certified Conversational AI Specialists",
+    "Advanced NLP and Machine Learning Training",
+    "Chatbot UX Design Certification",
+    "CRM Integration Specialists (Salesforce, HubSpot, etc.)",
+    "GDPR Compliance Experts for Irish Businesses"
+  ],
+  "yearsExperience": "8+ years in conversational AI and chatbot development",
+  "guarantees": [
+    "30-day satisfaction guarantee",
+    "Ongoing support and bug fixes included",
+    "Regular updates to improve chatbot performance",
+    "Comprehensive training provided for your team",
+    "GDPR-compliant data handling and privacy"
+  ],
+  "emergencyAvailable": false,
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1684369175833-4b445ad6bfb5?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "AI chatbot robot with laptop representing automated customer service",
+      "caption": "Custom AI chatbot development for Galway City businesses",
+      "credit": {
+        "photographer": "Mohamed Nohassi",
+        "unsplashUrl": "https://unsplash.com/photos/-0xMiYQmk8g"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1712002641088-9d76f9080889?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Person using smartphone with AI chatbot interface",
+        "caption": "24/7 customer service automation for Galway",
+        "credit": {
+          "photographer": "Solen Feyissa",
+          "unsplashUrl": "https://unsplash.com/photos/hWSNT_Pp4x4"
+        }
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1718241905462-56e7b9f722f3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "AI chatbot button on keyboard representing automation",
+        "caption": "Powered by advanced AI and natural language processing",
+        "credit": {
+          "photographer": "BoliviaInteligente",
+          "unsplashUrl": "https://unsplash.com/photos/DEci5GH0r0k"
+        }
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Analytics dashboard showing chatbot performance metrics",
+        "caption": "Track chatbot performance and customer interactions",
+        "credit": {
+          "photographer": "Luke Chesser",
+          "unsplashUrl": "https://unsplash.com/photos/JKUTrJ4vK00"
+        }
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Galway City Businesses Need AI Chatbots in 2025",
+    "How Our AI Chatbots Drive Real Business Results",
+    "Custom Chatbot Development Process for Galway",
+    "Industries We Serve in Galway City",
+    "Chatbot Development FAQs for Galway Businesses",
+    "Ready to Automate Your Customer Service?"
+  ],
+
+  "faq": [
+    {
+      "question": "How much does AI chatbot development cost in Galway City?",
+      "answer": "Chatbot costs vary based on complexity and features. Simple FAQ chatbots start around €3,500, while advanced AI chatbots with CRM integration, lead qualification, and machine learning range from €7,000-€20,000. We provide detailed quotes after understanding your specific Galway business requirements."
+    },
+    {
+      "question": "How long does it take to develop a custom chatbot?",
+      "answer": "Development timelines depend on chatbot complexity. Simple chatbots can be ready in 2-3 weeks. More sophisticated bots with custom integrations, complex conversation flows, and CRM connections typically take 6-10 weeks from initial consultation to launch."
+    },
+    {
+      "question": "Can your chatbots integrate with our existing systems?",
+      "answer": "Yes! We specialize in integrating chatbots with popular CRM systems (Salesforce, HubSpot), email platforms, booking systems, e-commerce platforms, and custom databases. Integration ensures seamless data flow and better customer experiences for your Galway business."
+    },
+    {
+      "question": "What's the difference between rule-based and AI chatbots?",
+      "answer": "Rule-based chatbots follow predetermined conversation paths based on keywords. AI chatbots use natural language processing to understand intent and context, providing more natural, flexible conversations. We recommend AI chatbots for better customer satisfaction and higher conversion rates."
+    },
+    {
+      "question": "Will the chatbot handle all customer inquiries or do we need staff?",
+      "answer": "Our chatbots handle the majority of common inquiries automatically (typically 70-80% for Galway City businesses). For complex issues requiring human judgment, the chatbot smoothly transfers to your team with full conversation context, making your staff more efficient."
+    },
+    {
+      "question": "Can chatbots work in multiple languages for Galway's international visitors?",
+      "answer": "Yes! Our AI chatbots support multiple languages, perfect for Galway's tourism and international business environment. We can configure chatbots to automatically detect user language or allow users to choose their preferred language."
+    },
+    {
+      "question": "How do you ensure chatbot responses are accurate for our business?",
+      "answer": "We train chatbots using your specific business information, FAQs, product details, and services. We test extensively before launch and continuously improve based on real interactions. Our quality assurance process includes regular reviews to maintain high accuracy for your Galway business."
+    },
+    {
+      "question": "Is customer data safe with your chatbots?",
+      "answer": "Absolutely. We design all chatbots to be GDPR-compliant and follow best practices for data security required for Irish businesses. Customer data is encrypted, stored securely in Ireland or EU, and we provide full transparency on data handling."
+    }
+  ],
+
+  "keywords": [
+    "AI chatbot development",
+    "chatbot services",
+    "conversational AI",
+    "customer service automation",
+    "AI chat solutions",
+    "chatbot builder",
+    "intelligent virtual assistant"
+  ],
+  "localKeywords": [
+    "chatbot development Galway",
+    "AI chatbot Galway City",
+    "Galway chatbot services",
+    "Ireland chatbot development",
+    "Galway AI services",
+    "customer service automation Galway",
+    "Galway AI development"
+  ],
+
+  "ctaPhone": "+353 91 123 4567",
+  "ctaText": "Get Your Free Chatbot Demo",
+  "ctaSecondary": "Request a Consultation"
+}

@@ -1,0 +1,174 @@
+{
+  "id": "conversion-optimization-galway-city",
+  "service": "Conversion Rate Optimization (CRO)",
+  "serviceSlug": "conversion-optimization",
+  "location": "Galway City",
+  "locationSlug": "galway-city",
+  "serviceNiche": "AI Digital Marketing Agency",
+
+  "pageTitle": "Conversion Rate Optimization Galway City - Double Your Website Conversions | Kraft",
+  "metaDescription": "Expert CRO services in Galway City. Turn more visitors into customers with data-driven optimization. A/B testing, UX improvements, conversion funnels. Free website audit!",
+
+  "heroHeadline": "Conversion Rate Optimization in Galway City",
+  "heroSubheadline": "More Leads • Higher Sales • Better ROI from Existing Traffic",
+
+  "description": "Kraft Agency delivers data-driven conversion rate optimization (CRO) services to businesses in Galway City, helping you get more leads, sales, and customers from your existing website traffic. Our systematic approach to CRO combines analytics, user research, A/B testing, and psychology to identify what's preventing visitors from converting and implement proven solutions.\n\nMany Galway City businesses invest heavily in driving traffic to their websites through SEO, PPC, and social media - but lose money when visitors don't convert into customers. Even small improvements in conversion rates can dramatically increase revenue without spending more on marketing. A website converting at 3% instead of 1% generates triple the business from the same traffic and ad spend.\n\nOur CRO process is scientific and systematic. We analyze your website data, study user behavior, identify conversion barriers, develop hypotheses for improvement, and run controlled A/B tests to prove what works. Whether you need more quote requests, phone calls, email signups, or e-commerce sales, we optimize your Galway City website to turn more visitors into customers and generate measurable ROI.",
+
+  "shortDescription": "Data-driven conversion rate optimization for Galway City businesses. Increase leads and sales from your existing traffic with proven CRO strategies, A/B testing, and user experience improvements.",
+
+  "benefits": [
+    "Increase conversion rates by 50-200% on average",
+    "Get more value from existing traffic and ad spend",
+    "Data-driven decisions backed by A/B test results",
+    "Improve user experience and customer satisfaction",
+    "Reduce customer acquisition costs significantly",
+    "Measurable ROI from every optimization",
+    "Comprehensive conversion funnel analysis",
+    "Ongoing testing and continuous improvement"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Conversion Audit & Analytics Analysis",
+      "description": "We analyze your Galway City website data using Google Analytics, heatmaps, session recordings, and conversion funnels. We identify where users drop off, which pages underperform, and what's preventing conversions."
+    },
+    {
+      "step": 2,
+      "title": "User Research & Hypothesis Development",
+      "description": "We conduct user research to understand your Galway City customers' motivations and barriers. Based on data and research, we develop hypotheses about what changes will improve conversions and prioritize tests by potential impact."
+    },
+    {
+      "step": 3,
+      "title": "A/B Test Design & Implementation",
+      "description": "We design controlled experiments to test our hypotheses - comparing original pages against optimized variations. Tests might include headlines, CTAs, forms, layouts, copy, images, or complete page redesigns."
+    },
+    {
+      "step": 4,
+      "title": "Data Collection & Statistical Analysis",
+      "description": "We run tests until we reach statistical significance, ensuring results are reliable. We analyze data to determine winners and understand why certain variations performed better for your Galway City audience."
+    },
+    {
+      "step": 5,
+      "title": "Implementation & Continuous Optimization",
+      "description": "We implement winning variations and document learnings. CRO is ongoing - we continuously run new tests, optimize different elements, and improve conversion rates over time as we learn more about your customers."
+    }
+  ],
+
+  "pricingInfo": "CRO services for Galway City businesses start from €1,500/month for focused optimization programs including analytics analysis, user research, and monthly A/B tests. Comprehensive CRO programs with advanced testing and multiple simultaneous experiments range from €2,500-€5,000/month. One-time conversion audits available from €1,800.",
+
+  "serviceArea": "Galway City and surrounding areas. We serve businesses throughout Ireland with remote CRO services.",
+  "availability": "Monday-Friday 9am-6pm for consultation and reporting. Tests run continuously 24/7.",
+
+  "qualifications": [
+    "Certified Conversion Optimization Specialists",
+    "Google Analytics Certified",
+    "A/B Testing Platform Experts (Optimizely, VWO, Google Optimize)",
+    "User Experience (UX) Design Certified",
+    "Behavioral Psychology & Persuasion Training"
+  ],
+  "yearsExperience": "10+ years optimizing website conversions",
+  "guarantees": [
+    "Data-driven approach with measurable results",
+    "Statistical significance in all A/B tests",
+    "Transparent reporting on all experiments",
+    "Documented ROI from optimization efforts",
+    "No long-term contracts required"
+  ],
+  "emergencyAvailable": false,
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Conversion rate optimization dashboard showing A/B test results and analytics",
+      "caption": "Data-driven CRO for Galway City businesses"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Analytics dashboard showing conversion funnel analysis",
+        "caption": "Comprehensive conversion funnel analysis"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542744173-05336fcc7ad4?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "CRO specialist analyzing user behavior data",
+        "caption": "Expert analysis of user behavior and patterns"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Team reviewing A/B test results and conversion data",
+        "caption": "Strategic optimization based on test results"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Website performance metrics showing conversion improvements",
+        "caption": "Measure conversion rate improvements over time"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Galway City Businesses Need Conversion Rate Optimization",
+    "How We Double Your Website Conversions",
+    "Our Data-Driven CRO Process",
+    "Galway City CRO Success Stories",
+    "Conversion Optimization FAQs",
+    "Start Optimizing Your Galway City Website Conversions"
+  ],
+
+  "faq": [
+    {
+      "question": "What is conversion rate optimization and why does my Galway City business need it?",
+      "answer": "CRO is the systematic process of increasing the percentage of website visitors who take desired actions (purchases, signups, calls, etc.). Even if you're getting decent traffic, poor conversion means wasted marketing spend. Improving conversion rates gives you more customers from the same traffic without increasing advertising costs."
+    },
+    {
+      "question": "How much improvement can I expect from CRO?",
+      "answer": "Results vary by starting point and industry, but most Galway City businesses see 30-150% improvement in conversion rates within 6 months of systematic optimization. Some individual tests produce even larger gains. The key is continuous testing and improvement over time."
+    },
+    {
+      "question": "How long does it take to see results from conversion optimization?",
+      "answer": "You'll start seeing insights immediately from our audit, but meaningful test results typically take 2-4 weeks per test depending on your traffic volume. Most Galway City clients see measurable improvements within the first 90 days as we implement winning variations."
+    },
+    {
+      "question": "What's the difference between CRO and website redesign?",
+      "answer": "Website redesigns are often based on opinions and aesthetics. CRO is data-driven - we make changes based on user behavior evidence and prove effectiveness through A/B testing. CRO provides measurable ROI whereas redesigns can actually hurt conversions if not done properly."
+    },
+    {
+      "question": "Do you need a lot of traffic for A/B testing to work?",
+      "answer": "More traffic allows faster testing, but we can work with most traffic levels by being strategic about what we test. For lower-traffic Galway City sites, we focus on high-impact changes and may use multivariate testing or longer test durations to reach statistical significance."
+    },
+    {
+      "question": "What types of elements do you test and optimize?",
+      "answer": "We test headlines, calls-to-action, form fields, page layouts, images, copy, navigation, checkout processes, pricing displays, trust signals, and more. We prioritize based on potential impact - testing high-traffic pages and high-friction points first."
+    },
+    {
+      "question": "How do you measure the success of CRO efforts?",
+      "answer": "We track conversion rate improvements, revenue increases, cost per acquisition decreases, and overall ROI from optimization. You'll receive detailed reports showing before/after comparisons, test results, and the financial impact of our optimization work."
+    },
+    {
+      "question": "Can CRO work for both lead generation and e-commerce sites?",
+      "answer": "Yes! CRO principles apply to any website with conversion goals. Whether you want more quote requests, demo signups, phone calls, or product sales, we optimize your Galway City website to maximize those specific conversions."
+    }
+  ],
+
+  "keywords": [
+    "conversion rate optimization",
+    "CRO services",
+    "A/B testing",
+    "website optimization",
+    "conversion funnel optimization",
+    "landing page optimization"
+  ],
+  "localKeywords": [
+    "conversion optimization Galway City",
+    "CRO services Galway",
+    "A/B testing Galway City",
+    "website optimization Galway",
+    "Galway digital marketing",
+    "conversion rate Galway City"
+  ],
+
+  "ctaPhone": "+353 91 123 4567",
+  "ctaText": "Get Your Free Conversion Audit",
+  "ctaSecondary": "Schedule CRO Consultation"
+}

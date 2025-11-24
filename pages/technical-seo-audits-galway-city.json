@@ -1,0 +1,174 @@
+{
+  "id": "technical-seo-audits-galway-city",
+  "service": "Technical SEO Audits",
+  "serviceSlug": "technical-seo-audits",
+  "location": "Galway City",
+  "locationSlug": "galway-city",
+  "serviceNiche": "AI Digital Marketing Agency",
+
+  "pageTitle": "Technical SEO Audits Galway City - Fix Website Issues & Rank Higher | Kraft",
+  "metaDescription": "Comprehensive technical SEO audits in Galway City. Identify and fix website issues killing your rankings. Site speed, mobile optimization, indexing problems solved. Get your free audit quote!",
+
+  "heroHeadline": "Technical SEO Audits in Galway City",
+  "heroSubheadline": "Fix Critical Issues • Improve Rankings • Boost Site Performance",
+
+  "description": "Kraft Agency provides comprehensive technical SEO audits for businesses in Galway City, identifying and resolving the hidden technical issues that prevent your website from ranking on Google. Our detailed audits uncover problems with site speed, mobile optimization, indexing, crawlability, and site architecture that could be costing you valuable traffic and customers.\n\nMany Galway City businesses have excellent content and products but suffer from technical SEO problems they don't even know exist. Issues like slow page load times, broken links, duplicate content, poor mobile experience, and indexing errors can severely limit your visibility on Google. Our technical SEO audit service uses advanced tools and AI-powered analysis to find every issue affecting your site's performance.\n\nOur audits go beyond surface-level checks to provide actionable recommendations prioritized by impact. You'll receive a detailed report showing exactly what's wrong, why it matters for your Galway City business, and step-by-step instructions for fixing each issue. We can also implement the fixes ourselves or work with your web developer to ensure everything is resolved correctly.",
+
+  "shortDescription": "Professional technical SEO audits for Galway City businesses. Identify and fix critical website issues affecting your Google rankings. Detailed reports with actionable fixes that drive real results.",
+
+  "benefits": [
+    "Comprehensive 100+ point technical SEO analysis",
+    "Identify issues preventing Google from indexing your site",
+    "Improve page load speed by 50-200%",
+    "Fix mobile usability problems hurting rankings",
+    "Resolve duplicate content and canonicalization issues",
+    "Prioritized action plan with step-by-step fixes",
+    "Before/after performance comparisons",
+    "Implementation support available"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Initial Site Crawl & Data Collection",
+      "description": "We perform a comprehensive crawl of your Galway City business website using professional SEO tools. This captures every page, link, image, and technical element to identify potential issues."
+    },
+    {
+      "step": 2,
+      "title": "Technical Analysis & Issue Identification",
+      "description": "Our SEO specialists analyze the crawl data alongside Google Search Console, PageSpeed Insights, and mobile testing tools. We identify all technical issues including indexing problems, speed issues, mobile errors, broken links, and security concerns."
+    },
+    {
+      "step": 3,
+      "title": "Competitor Benchmark Analysis",
+      "description": "We analyze how your website's technical performance compares to top-ranking competitors in your Galway City market. This reveals opportunities to gain competitive advantages through technical improvements."
+    },
+    {
+      "step": 4,
+      "title": "Prioritized Recommendations Report",
+      "description": "You receive a detailed audit report with issues organized by priority - critical, high, medium, and low impact. Each issue includes an explanation, impact on rankings, and clear instructions for resolution."
+    },
+    {
+      "step": 5,
+      "title": "Implementation & Verification",
+      "description": "We can implement the fixes ourselves or guide your developer through the process. After implementation, we verify all issues are resolved and measure the improvement in site performance and search visibility."
+    }
+  ],
+
+  "pricingInfo": "Technical SEO audit pricing depends on website size and complexity. Small Galway City business websites (under 100 pages) start from €1,500. Medium sites (100-1000 pages) range from €2,500-€4,500. Large enterprise sites require custom quotes. Implementation services available separately from €1,000/month depending on the scope of fixes required.",
+
+  "serviceArea": "Galway City Centre, Business Parks, and all Galway City commercial areas. Remote audits available for businesses anywhere in Ireland.",
+  "availability": "Monday-Friday 9am-6pm for consultation and support. Audit delivery typically within 7-10 business days.",
+
+  "qualifications": [
+    "Technical SEO Specialists with 10+ years experience",
+    "Google Analytics & Search Console Certified",
+    "Advanced Web Development Knowledge",
+    "Certified in Core Web Vitals Optimization",
+    "Site Speed Optimization Specialists"
+  ],
+  "yearsExperience": "12+ years in technical SEO and website optimization",
+  "guarantees": [
+    "Comprehensive audit covering 100+ technical factors",
+    "Actionable recommendations, not generic advice",
+    "Clear ROI projections for each fix",
+    "Follow-up verification after implementation",
+    "Support available during implementation phase"
+  ],
+  "emergencyAvailable": false,
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Technical SEO audit dashboard showing website performance analytics",
+      "caption": "Comprehensive technical SEO audits for Galway City businesses"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Website analytics and performance metrics on computer screen",
+        "caption": "Advanced tools reveal hidden technical SEO issues"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Web developer analyzing website code for technical issues",
+        "caption": "Expert technical analysis of your website structure"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542744173-05336fcc7ad4?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "SEO specialist reviewing technical audit on MacBook",
+        "caption": "Detailed technical SEO reports with actionable fixes"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Website performance monitoring dashboard with metrics",
+        "caption": "Continuous monitoring ensures ongoing optimization"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Technical SEO Audits Are Critical for Galway City Businesses",
+    "What Our Technical SEO Audit Covers",
+    "Common Technical Issues Hurting Galway City Websites",
+    "Our Comprehensive Technical SEO Audit Process",
+    "Technical SEO Audit FAQs",
+    "Get Your Technical SEO Audit for Your Galway City Website"
+  ],
+
+  "faq": [
+    {
+      "question": "What is a technical SEO audit and why does my Galway City business need one?",
+      "answer": "A technical SEO audit is a comprehensive analysis of your website's technical health and performance. It identifies issues that prevent Google from properly crawling, indexing, and ranking your site. Even if you have great content, technical problems can severely limit your visibility. For Galway City businesses competing online, technical SEO is crucial for rankings."
+    },
+    {
+      "question": "How long does a technical SEO audit take?",
+      "answer": "Most technical SEO audits take 7-10 business days depending on your website's size and complexity. Small Galway City business sites (under 100 pages) can often be audited faster, within 5-7 days. We provide thorough analysis rather than rushing through to ensure nothing is missed."
+    },
+    {
+      "question": "What technical issues do you look for in the audit?",
+      "answer": "We analyze 100+ technical factors including: page speed and Core Web Vitals, mobile usability, indexing and crawlability, site architecture, broken links, redirect chains, duplicate content, XML sitemaps, robots.txt, schema markup, HTTPS security, and much more. Every issue is documented with impact assessment."
+    },
+    {
+      "question": "Will you fix the issues or just identify them?",
+      "answer": "Our audit identifies and explains all issues with detailed fix instructions. We can either implement the fixes ourselves (additional cost) or work with your existing web developer. Many Galway City businesses prefer our implementation service to ensure fixes are done correctly and efficiently."
+    },
+    {
+      "question": "How much improvement can I expect from fixing technical SEO issues?",
+      "answer": "Results vary based on the severity of issues, but most Galway City businesses see 20-50% improvement in organic traffic within 3-6 months after implementing our recommendations. Sites with severe technical problems can see even greater improvements."
+    },
+    {
+      "question": "How often should I get a technical SEO audit?",
+      "answer": "We recommend annual audits for most Galway City businesses, or whenever you make significant website changes. E-commerce sites and larger businesses benefit from bi-annual audits. Ongoing monitoring is ideal for maintaining optimal technical health."
+    },
+    {
+      "question": "Do you provide support after delivering the audit?",
+      "answer": "Yes! We provide 30 days of support after audit delivery to answer questions about the findings and recommendations. We can also provide ongoing technical SEO monitoring and maintenance to ensure your site stays optimized."
+    },
+    {
+      "question": "What tools do you use for technical SEO audits?",
+      "answer": "We use professional tools including Screaming Frog, Google Search Console, Google PageSpeed Insights, GTmetrix, Ahrefs, SEMrush, and custom scripts. This comprehensive toolkit ensures we catch issues that single-tool audits might miss."
+    }
+  ],
+
+  "keywords": [
+    "technical SEO audit",
+    "website technical audit",
+    "SEO site audit",
+    "technical SEO analysis",
+    "website performance audit",
+    "SEO health check"
+  ],
+  "localKeywords": [
+    "technical SEO audit Galway City",
+    "website audit Galway",
+    "technical SEO Galway City",
+    "SEO services Galway",
+    "website optimization Galway City",
+    "Galway SEO agency"
+  ],
+
+  "ctaPhone": "+353 91 123 4567",
+  "ctaText": "Get Your Free SEO Audit Quote",
+  "ctaSecondary": "Download Sample Audit Report"
+}

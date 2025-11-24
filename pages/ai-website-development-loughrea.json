@@ -1,0 +1,186 @@
+{
+  "id": "ai-website-development-loughrea",
+  "service": "Website Development with AI Integration",
+  "serviceSlug": "ai-website-development",
+  "location": "Loughrea",
+  "locationSlug": "loughrea",
+  "serviceNiche": "AI Digital Marketing Agency",
+
+  "pageTitle": "AI Website Development Loughrea - Smart Websites That Convert | Kraft",
+  "metaDescription": "Modern website development with AI integration in Loughrea. Fast, mobile-responsive websites with chatbots, personalization, and smart features. Free consultation.",
+  "heroHeadline": "AI-Powered Website Development in Loughrea",
+  "heroSubheadline": "Modern Design • AI Features • Higher Conversions",
+
+  "description": "Kraft Agency builds intelligent, high-performing websites for Loughrea businesses, integrating cutting-edge AI features that enhance user experience, automate customer interactions, and drive more conversions. We don't just create beautiful websites—we build smart digital platforms that work 24/7 to grow your Loughrea business.\n\nTraditional websites are static brochures online. Our AI-enhanced websites actively engage visitors with intelligent chatbots answering questions instantly, personalized content recommendations based on user behavior, predictive search that anticipates what customers need, and automated lead capture that converts more browsers into buyers. For Loughrea businesses, these AI features mean your website becomes a powerful sales and service tool, not just an online business card.\n\nEvery website we build is mobile-first, lightning-fast, SEO-optimized, and designed with conversion in mind. Whether you're a Loughrea retailer needing e-commerce capabilities, a professional service requiring appointment scheduling, or a manufacturer showcasing products, we create custom solutions that reflect your brand and achieve your business goals. Our websites don't just look impressive—they deliver measurable results.",
+
+  "shortDescription": "Professional website development with AI integration for Loughrea businesses. Modern, fast, conversion-focused websites with smart features that drive growth.",
+
+  "benefits": [
+    "AI chatbots providing instant customer support",
+    "Personalized content based on visitor behavior",
+    "Mobile-first responsive design",
+    "Lightning-fast page load speeds",
+    "SEO-optimized from day one",
+    "Conversion-focused user experience",
+    "Automated lead capture and nurturing",
+    "Easy content management system"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Discovery & Strategy Planning",
+      "description": "We learn about your Loughrea business, target audience, competitors, and goals. We define website objectives, required features, AI integrations, and create a detailed project roadmap with timelines."
+    },
+    {
+      "step": 2,
+      "title": "Design & User Experience",
+      "description": "Our designers create custom mockups reflecting your brand identity. We focus on intuitive navigation, compelling calls-to-action, and user journeys that guide Loughrea visitors toward conversion."
+    },
+    {
+      "step": 3,
+      "title": "Development & AI Integration",
+      "description": "Developers build your website using modern frameworks, implementing AI features like chatbots, personalization engines, predictive search, and smart forms. All code is clean, secure, and scalable."
+    },
+    {
+      "step": 4,
+      "title": "Content Creation & SEO Optimization",
+      "description": "We craft compelling copy optimized for search engines and local Loughrea keywords. Technical SEO elements including schema markup, meta tags, and site architecture are implemented correctly from launch."
+    },
+    {
+      "step": 5,
+      "title": "Testing, Training & Launch",
+      "description": "Rigorous testing ensures everything works perfectly across all devices and browsers. We train your team on managing content, then launch your website with monitoring to ensure smooth performance."
+    }
+  ],
+
+  "pricingInfo": "Website development pricing varies by complexity and features. Basic business websites with AI chatbot start at €3,500. E-commerce sites with advanced AI personalization range from €8,000-€20,000. Custom web applications from €15,000+. Monthly maintenance packages available from €199/month.",
+
+  "serviceArea": "Loughrea, Kilchreest, Gort, Athenry, Ballinasloe, and all South-East Galway areas",
+  "availability": "Monday-Friday 9am-6pm for consultations and support. Emergency technical support available for critical issues.",
+
+  "qualifications": [
+    "Certified Web Developers (React, Next.js, WordPress)",
+    "AI Integration Specialists",
+    "UX/UI Design Certified",
+    "Google PageSpeed Optimization Experts",
+    "WCAG Accessibility Compliance Certified"
+  ],
+  "yearsExperience": "12+ years building websites, 4+ years integrating AI features",
+  "guarantees": [
+    "Mobile-responsive design guaranteed",
+    "90+ PageSpeed score commitment",
+    "30-day post-launch support included",
+    "Security and GDPR compliance",
+    "Training and documentation provided"
+  ],
+  "emergencyAvailable": true,
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Web developer working on modern website with code on MacBook",
+      "caption": "Professional website development for Loughrea businesses",
+      "credit": {
+        "photographer": "Christopher Gower",
+        "unsplashUrl": "https://unsplash.com/photos/m_HRfLhgABo"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1457305237443-44c3d5a30b89?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Dual monitors showing web design and development",
+        "caption": "Modern development tools and technologies",
+        "credit": {
+          "photographer": "Farzad",
+          "unsplashUrl": "https://unsplash.com/photos/p-xSl33Wxyc"
+        }
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Smartphone and laptop showing responsive website design",
+        "caption": "Mobile-first responsive design for all devices",
+        "credit": {
+          "photographer": "Format",
+          "unsplashUrl": "https://unsplash.com/photos/arLiBHBp6Hk"
+        }
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Team collaborating on website design and user experience",
+        "caption": "Collaborative approach to website development",
+        "credit": {
+          "photographer": "Kelly Sikkema",
+          "unsplashUrl": "https://unsplash.com/photos/tQQ4BwN_UFs"
+        }
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Loughrea Businesses Need AI-Powered Websites",
+    "AI Features That Transform Your Website",
+    "Our Website Development Process",
+    "Portfolio: Websites Built for Irish Businesses",
+    "Website Development FAQs for Loughrea Businesses",
+    "Ready to Build Your Smart Website in Loughrea?"
+  ],
+
+  "faq": [
+    {
+      "question": "What AI features can you integrate into my Loughrea business website?",
+      "answer": "We integrate various AI features including intelligent chatbots for 24/7 customer support, personalized content recommendations based on visitor behavior, predictive search that anticipates customer needs, automated lead qualification, smart forms that adapt questions based on responses, and AI-powered product recommendations for e-commerce sites. Each integration is customized for your specific Loughrea business needs."
+    },
+    {
+      "question": "How long does it take to build a website with AI integration?",
+      "answer": "Timeline depends on complexity. A basic business website with AI chatbot typically takes 4-6 weeks. More complex sites with e-commerce, advanced AI personalization, and custom features take 8-12 weeks. We provide detailed timelines during the planning phase and keep Loughrea clients updated throughout development."
+    },
+    {
+      "question": "Will my website work on mobile phones and tablets?",
+      "answer": "Absolutely! All our websites are mobile-first, meaning we design for smartphones first, then scale up to tablets and desktops. With over 70% of Loughrea web traffic coming from mobile devices, mobile optimization isn't optional—it's essential. Your site will look great and function perfectly on every device."
+    },
+    {
+      "question": "Can I update the website content myself or do I need a developer?",
+      "answer": "Yes, you can easily update content yourself! We build sites on user-friendly content management systems (WordPress, Webflow, or custom CMS) with intuitive interfaces. We provide training and documentation so your Loughrea team can manage blog posts, update services, add products, and make basic changes without technical knowledge."
+    },
+    {
+      "question": "Is the AI chatbot smart enough to handle customer questions?",
+      "answer": "Yes! We train the AI chatbot specifically on your business information, products, services, and common customer questions. It handles 70-80% of inquiries automatically and intelligently routes complex questions to your team. The chatbot learns from interactions and improves over time, providing increasingly helpful responses to Loughrea customers."
+    },
+    {
+      "question": "Will my website be optimized for Google search?",
+      "answer": "Yes, SEO optimization is built in from day one. We implement proper technical SEO (fast loading, clean code, mobile optimization), on-page SEO (optimized content, meta tags, headers), and local SEO elements for Loughrea searches. Your new website will have a strong foundation for ranking well in search results."
+    },
+    {
+      "question": "What happens after the website launches?",
+      "answer": "After launch, we provide 30 days of included support for any adjustments or questions. Many Loughrea clients choose ongoing maintenance packages (€199-€499/month) covering security updates, backups, performance monitoring, content updates, and continued AI optimization. Websites require ongoing maintenance to stay secure and perform optimally."
+    },
+    {
+      "question": "How much does a website with AI features cost?",
+      "answer": "Investment depends on your requirements. Basic business websites with AI chatbot start around €3,500. E-commerce sites with advanced AI personalization range from €8,000-€20,000. Custom web applications with sophisticated AI features start at €15,000+. We provide detailed quotes after understanding your Loughrea business needs and goals."
+    }
+  ],
+
+  "keywords": [
+    "website development",
+    "AI website",
+    "web design",
+    "website builder",
+    "responsive website",
+    "e-commerce development",
+    "custom website"
+  ],
+  "localKeywords": [
+    "website development Loughrea",
+    "web design Loughrea",
+    "Loughrea website builder",
+    "AI website Loughrea",
+    "web developer Loughrea",
+    "website design Galway",
+    "Loughrea web services"
+  ],
+
+  "ctaPhone": "+353 91 123 4567",
+  "ctaText": "Get Your Free Website Consultation",
+  "ctaSecondary": "Request a Quote"
+}

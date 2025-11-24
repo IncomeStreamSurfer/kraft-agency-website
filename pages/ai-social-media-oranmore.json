@@ -1,0 +1,195 @@
+{
+  "id": "ai-social-media-oranmore",
+  "service": "AI Social Media Management",
+  "serviceSlug": "ai-social-media",
+  "location": "Oranmore",
+  "locationSlug": "oranmore",
+  "serviceNiche": "AI Digital Marketing Agency",
+
+  "pageTitle": "AI Social Media Management Oranmore - Automate Content & Grow Followers | Kraft",
+  "metaDescription": "Expert AI social media management in Oranmore. Automate content creation, schedule posts, and grow engagement across all platforms. Save 20+ hours per week.",
+  "heroHeadline": "AI Social Media Management in Oranmore",
+  "heroSubheadline": "Automated Content Creation • Smart Scheduling • Analytics & Growth",
+
+  "description": "Kraft Agency brings cutting-edge AI social media management to businesses in Oranmore, helping you maintain a consistent, engaging social presence without the time drain. Our AI-powered platform creates on-brand content, schedules posts at optimal times, and analyzes performance across Facebook, Instagram, LinkedIn, Twitter, and TikTok.\n\nSocial media success requires consistent posting, quick responses, and data-driven optimization—tasks that can consume 20+ hours per week for Oranmore businesses. Our AI automation handles content ideation, copywriting, hashtag research, image selection, and scheduling, allowing you to maintain an active social presence while focusing on running your business.\n\nOranmore businesses choosing Kraft Agency benefit from AI that understands your brand voice, audience preferences, and industry trends. We don't just post content—we build engaged communities that drive real business results. Whether you're a local retailer, restaurant, service provider, or professional firm in Oranmore, our AI social media management scales with your ambitions while maintaining authentic, human-like interactions.",
+
+  "shortDescription": "Professional AI social media management in Oranmore. Automate content creation, optimize posting schedules, and grow your following across all platforms while saving 20+ hours per week.",
+
+  "benefits": [
+    "Save 20+ hours per week on social media management",
+    "AI-generated content that matches your brand voice",
+    "Automated posting at optimal engagement times",
+    "Real-time monitoring and quick response to comments",
+    "Data-driven insights for continuous improvement",
+    "Consistent presence across all major platforms",
+    "Hashtag research and trend identification",
+    "Monthly performance reports with actionable insights"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Brand Voice Analysis & Strategy Development",
+      "description": "We analyze your existing content, brand guidelines, and target audience in Oranmore to train our AI on your unique voice. We develop a comprehensive social media strategy aligned with your business goals."
+    },
+    {
+      "step": 2,
+      "title": "Content Calendar Creation & Approval",
+      "description": "Our AI generates a 30-day content calendar with posts tailored to your industry, audience, and seasonal trends relevant to Oranmore. You review and approve content before scheduling."
+    },
+    {
+      "step": 3,
+      "title": "Automated Scheduling & Publishing",
+      "description": "Content is automatically scheduled for optimal engagement times across all your social platforms. Our AI adjusts posting times based on when your Oranmore audience is most active."
+    },
+    {
+      "step": 4,
+      "title": "Engagement Monitoring & Community Management",
+      "description": "AI monitors comments, messages, and mentions in real-time, providing suggested responses or alerting you to important interactions requiring personal attention."
+    },
+    {
+      "step": 5,
+      "title": "Performance Analysis & Optimization",
+      "description": "Monthly reports show growth metrics, engagement rates, and content performance. Our AI continuously learns from what resonates with your audience and refines future content."
+    }
+  ],
+
+  "pricingInfo": "AI social media management packages start from €499/month for basic automation (1-2 platforms, 20 posts/month) to €1,499/month for comprehensive management (all platforms, 60+ posts/month, community management, advertising). Custom packages available for Oranmore businesses with specific needs.",
+
+  "serviceArea": "Oranmore, Galway City, Renmore, Doughiska, and surrounding East Galway areas within 15km",
+  "availability": "AI systems operate 24/7. Support available Monday-Friday 9am-6pm, with emergency support for reputation management issues.",
+
+  "qualifications": [
+    "Certified Social Media Marketing Specialists",
+    "AI Content Generation Experts",
+    "Meta Business Partner Certified",
+    "LinkedIn Marketing Certified",
+    "Hootsuite Social Marketing Certified"
+  ],
+  "yearsExperience": "8+ years in social media management, 3+ years using AI automation",
+  "guarantees": [
+    "Content approval before posting",
+    "Monthly performance reports",
+    "No long-term contracts",
+    "Dedicated account manager",
+    "Brand voice consistency guaranteed"
+  ],
+  "emergencyAvailable": true,
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1622782914767-404fb9ab3f57?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Person holding smartphone with social media analytics and engagement metrics",
+      "caption": "AI-powered social media management for Oranmore businesses",
+      "credit": {
+        "photographer": "Georgia de Lotz",
+        "unsplashUrl": "https://unsplash.com/photos/Ebb8fe-NZtM"
+      }
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1643503640904-75c1a2093570?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Collection of social media platform logos and icons",
+        "caption": "Manage all your social platforms from one AI-powered dashboard",
+        "credit": {
+          "photographer": "Aman Pal",
+          "unsplashUrl": "https://unsplash.com/photos/15r9RAOy38Q"
+        }
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Laptop displaying social media analytics dashboard with charts and metrics",
+        "caption": "Track performance with comprehensive analytics",
+        "credit": {
+          "photographer": "Carlos Muza",
+          "unsplashUrl": "https://unsplash.com/photos/hpjSkU2UYSU"
+        }
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1542744173-05336fcc7ad4?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Person using laptop for social media content creation",
+        "caption": "AI-generated content that matches your brand voice",
+        "credit": {
+          "photographer": "Campaign Creators",
+          "unsplashUrl": "https://unsplash.com/photos/pypeCEaJeZY"
+        }
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1556155092-490a1ba16284?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Business professional reviewing social media performance on MacBook",
+        "caption": "Data-driven insights for continuous improvement",
+        "credit": {
+          "photographer": "Austin Distel",
+          "unsplashUrl": "https://unsplash.com/photos/744oGeqpxPQ"
+        }
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Oranmore Businesses Need AI Social Media Management",
+    "How Our AI Creates Engaging Content for Your Brand",
+    "The Complete AI Social Media Management Process",
+    "Real Results: Oranmore Businesses Growing on Social Media",
+    "Social Media Management FAQs for Oranmore Businesses",
+    "Ready to Automate Your Social Media in Oranmore?"
+  ],
+
+  "faq": [
+    {
+      "question": "How does AI social media management work for Oranmore businesses?",
+      "answer": "Our AI learns your brand voice, industry, and audience preferences to generate authentic social media content. It analyzes what performs well with your Oranmore audience, schedules posts at optimal times, and provides insights for continuous improvement. You maintain full control with approval workflows and can intervene anytime."
+    },
+    {
+      "question": "Will the AI-generated content sound robotic or fake?",
+      "answer": "No! Our AI is trained on your specific brand voice and creates content that sounds natural and human. Oranmore clients consistently tell us they can't distinguish between AI-generated and human-written posts. You also review and approve all content before it goes live."
+    },
+    {
+      "question": "Can the AI handle customer inquiries and comments?",
+      "answer": "Yes, our AI monitors comments, messages, and mentions in real-time. For common questions, it can suggest appropriate responses. For sensitive matters or unique situations, it alerts you immediately so you can provide a personal touch. The AI learns from your responses to handle similar inquiries in the future."
+    },
+    {
+      "question": "Which social media platforms do you manage?",
+      "answer": "We manage all major platforms including Facebook, Instagram, LinkedIn, Twitter, TikTok, Pinterest, and YouTube. Most Oranmore businesses start with 2-3 platforms based on where their target audience is most active."
+    },
+    {
+      "question": "How much time will I save with AI social media management?",
+      "answer": "Most Oranmore business owners report saving 15-25 hours per week on social media tasks. The AI handles content creation, scheduling, hashtag research, trend monitoring, and basic engagement—tasks that traditionally consume significant time."
+    },
+    {
+      "question": "What kind of results can I expect?",
+      "answer": "Results vary by industry and starting point, but Oranmore clients typically see 30-50% growth in followers within 3 months, 2-3x engagement rates, and consistent presence that builds brand awareness. The key is AI-powered consistency and data-driven optimization."
+    },
+    {
+      "question": "Can I still post content manually if I want to?",
+      "answer": "Absolutely! Our system complements your efforts, not replaces them. You can post manually anytime, and the AI will adjust the automated schedule accordingly. Many Oranmore businesses use AI for daily consistency and post manually for special announcements or real-time updates."
+    },
+    {
+      "question": "How quickly can we get started?",
+      "answer": "Setup takes 5-7 business days. We analyze your brand, configure the AI, create an initial content calendar, and train you on the platform. Content can start publishing as soon as you approve the first batch of posts."
+    }
+  ],
+
+  "keywords": [
+    "AI social media management",
+    "social media automation",
+    "automated content creation",
+    "social media scheduling",
+    "social media marketing",
+    "content marketing automation",
+    "social media analytics"
+  ],
+  "localKeywords": [
+    "social media management Oranmore",
+    "AI marketing Oranmore",
+    "social media services Oranmore",
+    "digital marketing Oranmore",
+    "Oranmore business marketing",
+    "social media Galway",
+    "content creation Oranmore"
+  ],
+
+  "ctaPhone": "+353 91 123 4567",
+  "ctaText": "Get Your Free Social Media Audit",
+  "ctaSecondary": "Schedule a Strategy Call"
+}

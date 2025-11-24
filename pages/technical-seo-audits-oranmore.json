@@ -1,0 +1,174 @@
+{
+  "id": "technical-seo-audits-oranmore",
+  "service": "Technical SEO Audits",
+  "serviceSlug": "technical-seo-audits",
+  "location": "Oranmore",
+  "locationSlug": "oranmore",
+  "serviceNiche": "AI Digital Marketing Agency",
+
+  "pageTitle": "Technical SEO Audits Oranmore - Improve Your Website Rankings | Kraft Agency",
+  "metaDescription": "Professional technical SEO audits for Oranmore businesses. Fix website speed, mobile issues, and indexing problems. Boost your Google rankings. Free consultation available!",
+
+  "heroHeadline": "Technical SEO Audits in Oranmore",
+  "heroSubheadline": "Fix Website Issues • Improve Performance • Rank Higher on Google",
+
+  "description": "Kraft Agency delivers professional technical SEO audits to businesses in Oranmore, helping local companies identify and resolve website issues that limit their online visibility. Our comprehensive audits examine every technical aspect of your website to ensure it performs optimally for both users and search engines.\n\nMany Oranmore businesses invest in beautiful websites but overlook critical technical factors that affect search engine rankings. Slow loading times, mobile compatibility issues, broken links, and indexing problems can significantly reduce your ability to attract customers from Google searches. Our technical SEO audit service reveals these hidden issues and provides clear solutions.\n\nWhether you operate a retail business, professional service, or growing company in Oranmore's thriving business community, our technical audits ensure your website is working as hard as you are to attract customers. We serve businesses throughout Oranmore and surrounding areas with expert technical SEO analysis and implementation support.",
+
+  "shortDescription": "Expert technical SEO audits for Oranmore businesses. Discover and fix website issues hurting your rankings. Get detailed recommendations to improve performance and attract more customers.",
+
+  "benefits": [
+    "Detailed analysis of your Oranmore business website",
+    "Identify speed issues costing you customers",
+    "Fix mobile usability problems",
+    "Resolve Google indexing and crawl errors",
+    "Clear, prioritized action plan for improvements",
+    "Competitive analysis against other Oranmore businesses",
+    "Measurable improvements in website performance",
+    "Expert guidance on implementing fixes"
+  ],
+
+  "process": [
+    {
+      "step": 1,
+      "title": "Comprehensive Website Analysis",
+      "description": "We thoroughly analyze your Oranmore business website using professional SEO tools. This includes checking site speed, mobile performance, security, links, content structure, and how search engines interact with your site."
+    },
+    {
+      "step": 2,
+      "title": "Issue Identification & Impact Assessment",
+      "description": "We identify all technical issues affecting your site's performance and rankings. Each issue is evaluated for its impact on your ability to attract Oranmore customers through search engines."
+    },
+    {
+      "step": 3,
+      "title": "Detailed Audit Report Creation",
+      "description": "You receive a comprehensive report explaining each issue in plain language, why it matters for your Oranmore business, and exactly how to fix it. Issues are prioritized so you know what to tackle first."
+    },
+    {
+      "step": 4,
+      "title": "Review Call & Recommendations",
+      "description": "We schedule a call to walk you through the audit findings, answer your questions, and discuss the best approach for implementing improvements to your Oranmore business website."
+    },
+    {
+      "step": 5,
+      "title": "Implementation Support",
+      "description": "We provide ongoing support during implementation, either working directly on your site or guiding your web developer. After fixes are complete, we verify improvements and measure the impact on your site's performance."
+    }
+  ],
+
+  "pricingInfo": "Technical SEO audits for Oranmore businesses are priced based on website size and complexity. Small business websites typically start from €1,200 for a comprehensive audit. Medium-sized sites range from €2,000-€3,500. We also offer implementation packages starting from €800/month to handle the technical fixes for you.",
+
+  "serviceArea": "Oranmore village, Renville, Maree, Oranhill, and surrounding East Galway areas",
+  "availability": "Monday-Friday 9am-6pm. Audit reports typically delivered within 7-10 business days of starting the analysis.",
+
+  "qualifications": [
+    "Certified Technical SEO Specialists",
+    "Google Search Console Experts",
+    "Web Development & Performance Optimization",
+    "Mobile-First Indexing Specialists",
+    "10+ Years SEO Experience"
+  ],
+  "yearsExperience": "12+ years optimizing websites for search engines",
+  "guarantees": [
+    "Thorough analysis of all technical SEO factors",
+    "Clear, actionable recommendations",
+    "Plain-language explanations",
+    "Implementation guidance included",
+    "30-day support after audit delivery"
+  ],
+  "emergencyAvailable": false,
+
+  "images": {
+    "heroImage": {
+      "url": "https://images.unsplash.com/photo-1542744173-05336fcc7ad4?ixlib=rb-4.0.3&w=1920&q=80",
+      "alt": "Technical SEO specialist analyzing website performance on laptop",
+      "caption": "Professional technical SEO audits for Oranmore businesses"
+    },
+    "gallery": [
+      {
+        "url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Web developer reviewing website code and performance",
+        "caption": "In-depth technical analysis of your website"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "SEO analytics dashboard showing website metrics",
+        "caption": "Comprehensive reporting on all technical factors"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Website performance monitoring and optimization tools",
+        "caption": "Professional tools for technical SEO analysis"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&w=1200&q=80",
+        "alt": "Digital marketing analytics showing website improvement",
+        "caption": "Measure improvements after implementing fixes"
+      }
+    ]
+  },
+
+  "h2Headings": [
+    "Why Oranmore Businesses Need Technical SEO Audits",
+    "What We Check in Our Technical SEO Audits",
+    "Common Website Issues Affecting Oranmore Businesses",
+    "Our Technical SEO Audit Process for Oranmore",
+    "Technical SEO FAQs for Oranmore Business Owners",
+    "Request Your Technical SEO Audit in Oranmore"
+  ],
+
+  "faq": [
+    {
+      "question": "What is included in a technical SEO audit for my Oranmore business?",
+      "answer": "Our technical SEO audit includes analysis of site speed, mobile usability, indexing status, crawlability, site structure, broken links, redirects, duplicate content, XML sitemaps, robots.txt, HTTPS security, Core Web Vitals, schema markup, and more. You'll receive a detailed report covering all technical aspects affecting your site's performance."
+    },
+    {
+      "question": "How will a technical SEO audit help my Oranmore business get more customers?",
+      "answer": "Technical issues often prevent potential customers from finding your business on Google. Fixing these issues improves your search rankings, increases your visibility to Oranmore residents searching for your services, and ensures your website loads quickly and works properly on mobile devices - all leading to more customers."
+    },
+    {
+      "question": "Do I need technical knowledge to understand the audit report?",
+      "answer": "No! We write our audit reports in plain language that Oranmore business owners can understand, even without technical expertise. We explain each issue, why it matters, and how to fix it. Plus, we schedule a review call to walk you through the findings and answer all your questions."
+    },
+    {
+      "question": "Can you implement the fixes or do I need to hire a developer?",
+      "answer": "We offer both options! We can either implement the technical fixes ourselves (additional cost) or provide detailed instructions for your existing web developer to follow. Many Oranmore businesses choose our implementation service for convenience and peace of mind."
+    },
+    {
+      "question": "How long will it take to see results after fixing technical issues?",
+      "answer": "Some improvements are immediate - like faster page load speeds. SEO ranking improvements typically take 4-12 weeks as Google recrawls and re-evaluates your site. Most Oranmore businesses see measurable traffic increases within 2-3 months after implementing our recommendations."
+    },
+    {
+      "question": "Is a one-time audit enough or do I need ongoing technical SEO?",
+      "answer": "A one-time audit is a great start and will address current issues. However, websites evolve and Google's requirements change. We recommend annual audits for most Oranmore businesses, or ongoing technical SEO monitoring if you regularly update your website or operate in a competitive market."
+    },
+    {
+      "question": "What if my website is on a platform like Shopify or Wix?",
+      "answer": "We audit websites on all platforms including Shopify, Wix, WordPress, Squarespace, and custom-built sites. While some platforms have limitations, we provide recommendations that work within your platform's capabilities and can often find significant improvements."
+    },
+    {
+      "question": "How do I know if my Oranmore business needs a technical SEO audit?",
+      "answer": "Signs you need an audit include: slow website loading, poor mobile experience, declining search rankings, low website traffic, Google Search Console errors, or if you haven't had a technical review in over a year. If you're unsure, contact us for a free consultation to assess your needs."
+    }
+  ],
+
+  "keywords": [
+    "technical SEO audit",
+    "website audit",
+    "SEO analysis",
+    "site performance audit",
+    "technical website review",
+    "SEO health check"
+  ],
+  "localKeywords": [
+    "technical SEO audit Oranmore",
+    "website audit Oranmore",
+    "SEO services Oranmore",
+    "website optimization Oranmore",
+    "Oranmore SEO agency",
+    "technical SEO Galway"
+  ],
+
+  "ctaPhone": "+353 91 123 4567",
+  "ctaText": "Request Your Technical SEO Audit",
+  "ctaSecondary": "Schedule a Free Consultation"
+}

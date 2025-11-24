@@ -1,0 +1,741 @@
+{
+  "serviceArea": {
+    "mainCity": "Galway",
+    "region": "County Galway",
+    "country": "Ireland",
+    "serviceRadius": {
+      "value": 60,
+      "unit": "km",
+      "rationale": "Digital marketing services in Ireland - clients can work remotely and travel further for professional services"
+    }
+  },
+  "totalLocations": 48,
+  "locations": [
+    {
+      "id": "galway-city",
+      "name": "Galway City",
+      "slug": "galway-city",
+      "type": "city",
+      "isMainCity": true,
+      "distanceFromMain": {
+        "value": 0,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "85910",
+      "urbanRural": "urban",
+      "businessPotential": "high",
+      "coordinates": {
+        "latitude": 53.2707,
+        "longitude": -9.0568
+      }
+    },
+    {
+      "id": "oranmore",
+      "name": "Oranmore",
+      "slug": "oranmore",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 8,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "5000+",
+      "urbanRural": "suburban",
+      "businessPotential": "high"
+    },
+    {
+      "id": "salthill",
+      "name": "Salthill",
+      "slug": "salthill",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 3,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "6000+",
+      "urbanRural": "urban",
+      "businessPotential": "high"
+    },
+    {
+      "id": "knocknacarra",
+      "name": "Knocknacarra",
+      "slug": "knocknacarra",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 5,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "urban",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "barna",
+      "name": "Barna",
+      "slug": "barna",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 8,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "2500+",
+      "urbanRural": "suburban",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "moycullen",
+      "name": "Moycullen",
+      "slug": "moycullen",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 12,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "1500+",
+      "urbanRural": "rural",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "claregalway",
+      "name": "Claregalway",
+      "slug": "claregalway",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 12,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "1800+",
+      "urbanRural": "rural",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "clarinbridge",
+      "name": "Clarinbridge",
+      "slug": "clarinbridge",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 15,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "1200+",
+      "urbanRural": "rural",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "athenry",
+      "name": "Athenry",
+      "slug": "athenry",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 22,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "4000+",
+      "urbanRural": "urban",
+      "businessPotential": "high"
+    },
+    {
+      "id": "loughrea",
+      "name": "Loughrea",
+      "slug": "loughrea",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 29,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "5500+",
+      "urbanRural": "urban",
+      "businessPotential": "high"
+    },
+    {
+      "id": "tuam",
+      "name": "Tuam",
+      "slug": "tuam",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 34,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "8500+",
+      "urbanRural": "urban",
+      "businessPotential": "high"
+    },
+    {
+      "id": "ballinasloe",
+      "name": "Ballinasloe",
+      "slug": "ballinasloe",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 60,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "6500+",
+      "urbanRural": "urban",
+      "businessPotential": "high"
+    },
+    {
+      "id": "gort",
+      "name": "Gort",
+      "slug": "gort",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 42,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "3000+",
+      "urbanRural": "urban",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "clifden",
+      "name": "Clifden",
+      "slug": "clifden",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 78,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "2000+",
+      "urbanRural": "rural",
+      "businessPotential": "medium",
+      "notes": "Capital of Connemara - tourism hub"
+    },
+    {
+      "id": "headford",
+      "name": "Headford",
+      "slug": "headford",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 26,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "2000+",
+      "urbanRural": "rural",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "oughterard",
+      "name": "Oughterard",
+      "slug": "oughterard",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 27,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "1300+",
+      "urbanRural": "rural",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "craughwell",
+      "name": "Craughwell",
+      "slug": "craughwell",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 25,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "1500+",
+      "urbanRural": "rural",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "kinvara",
+      "name": "Kinvara",
+      "slug": "kinvara",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 32,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "1400+",
+      "urbanRural": "rural",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "spiddal",
+      "name": "Spiddal",
+      "slug": "spiddal",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 19,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "1500+",
+      "urbanRural": "rural",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "castlegar",
+      "name": "Castlegar",
+      "slug": "castlegar",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 6,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "suburban",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "carnmore",
+      "name": "Carnmore",
+      "slug": "carnmore",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 10,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "suburban",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "ballygar",
+      "name": "Ballygar",
+      "slug": "ballygar",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 52,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "rural",
+      "businessPotential": "low"
+    },
+    {
+      "id": "mountbellew",
+      "name": "Mountbellew",
+      "slug": "mountbellew",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 48,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "1200+",
+      "urbanRural": "rural",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "glenamaddy",
+      "name": "Glenamaddy",
+      "slug": "glenamaddy",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 56,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "800+",
+      "urbanRural": "rural",
+      "businessPotential": "low"
+    },
+    {
+      "id": "portumna",
+      "name": "Portumna",
+      "slug": "portumna",
+      "type": "town",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 58,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "1600+",
+      "urbanRural": "rural",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "ardrahan",
+      "name": "Ardrahan",
+      "slug": "ardrahan",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 33,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "rural",
+      "businessPotential": "low"
+    },
+    {
+      "id": "kilcolgan",
+      "name": "Kilcolgan",
+      "slug": "kilcolgan",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 24,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "rural",
+      "businessPotential": "low"
+    },
+    {
+      "id": "roundstone",
+      "name": "Roundstone",
+      "slug": "roundstone",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 70,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "rural",
+      "businessPotential": "medium",
+      "notes": "Tourist destination in Connemara"
+    },
+    {
+      "id": "carraroe",
+      "name": "Carraroe",
+      "slug": "carraroe",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 38,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "rural",
+      "businessPotential": "low",
+      "notes": "Gaeltacht area"
+    },
+    {
+      "id": "inverin",
+      "name": "Inverin",
+      "slug": "inverin",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 30,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "rural",
+      "businessPotential": "low",
+      "notes": "Gaeltacht area"
+    },
+    {
+      "id": "furbo",
+      "name": "Furbo",
+      "slug": "furbo",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 12,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "suburban",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "renmore",
+      "name": "Renmore",
+      "slug": "renmore",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 4,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "urban",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "ballybane",
+      "name": "Ballybane",
+      "slug": "ballybane",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 5,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "urban",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "mervue",
+      "name": "Mervue",
+      "slug": "mervue",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 4,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "urban",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "doughiska",
+      "name": "Doughiska",
+      "slug": "doughiska",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 6,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "suburban",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "parkmore",
+      "name": "Parkmore",
+      "slug": "parkmore",
+      "type": "area",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 7,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "suburban",
+      "businessPotential": "high",
+      "notes": "Major business park area"
+    },
+    {
+      "id": "roscam",
+      "name": "Roscam",
+      "slug": "roscam",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 7,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "suburban",
+      "businessPotential": "medium"
+    },
+    {
+      "id": "cong",
+      "name": "Cong",
+      "slug": "cong",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 42,
+        "unit": "km"
+      },
+      "county": "County Galway/Mayo",
+      "population": "200+",
+      "urbanRural": "rural",
+      "businessPotential": "medium",
+      "notes": "Tourist destination - The Quiet Man village"
+    },
+    {
+      "id": "corrandulla",
+      "name": "Corrandulla",
+      "slug": "corrandulla",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 18,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "rural",
+      "businessPotential": "low"
+    },
+    {
+      "id": "monivea",
+      "name": "Monivea",
+      "slug": "monivea",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 30,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "rural",
+      "businessPotential": "low"
+    },
+    {
+      "id": "dunmore",
+      "name": "Dunmore",
+      "slug": "dunmore",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 40,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "population": "800+",
+      "urbanRural": "rural",
+      "businessPotential": "low"
+    },
+    {
+      "id": "milltown",
+      "name": "Milltown",
+      "slug": "milltown",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 45,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "rural",
+      "businessPotential": "low"
+    },
+    {
+      "id": "eyrecourt",
+      "name": "Eyrecourt",
+      "slug": "eyrecourt",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 54,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "rural",
+      "businessPotential": "low"
+    },
+    {
+      "id": "woodford",
+      "name": "Woodford",
+      "slug": "woodford",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 55,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "rural",
+      "businessPotential": "low"
+    },
+    {
+      "id": "leenaun",
+      "name": "Leenaun",
+      "slug": "leenaun",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 65,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "rural",
+      "businessPotential": "low",
+      "notes": "At head of Killary Harbour fjord"
+    },
+    {
+      "id": "letterfrack",
+      "name": "Letterfrack",
+      "slug": "letterfrack",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 75,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "rural",
+      "businessPotential": "low",
+      "notes": "Connemara National Park area"
+    },
+    {
+      "id": "cleggan",
+      "name": "Cleggan",
+      "slug": "cleggan",
+      "type": "village",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 85,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "rural",
+      "businessPotential": "low",
+      "notes": "Fishing village near Clifden"
+    },
+    {
+      "id": "westside",
+      "name": "Westside",
+      "slug": "westside",
+      "type": "suburb",
+      "isMainCity": false,
+      "distanceFromMain": {
+        "value": 2,
+        "unit": "km"
+      },
+      "county": "County Galway",
+      "urbanRural": "urban",
+      "businessPotential": "medium"
+    }
+  ],
+  "metadata": {
+    "researchDate": "2025-11-24",
+    "sources": [
+      "Galway Tourism Official Website",
+      "Wikipedia - List of towns and villages in County Galway",
+      "Galway Transport Info - Suburb Maps",
+      "Logainm.ie - Irish Placenames Database",
+      "Local area knowledge"
+    ],
+    "notes": [
+      "Service radius of 60km chosen for digital marketing services as clients can work remotely",
+      "Locations include mix of urban suburbs, towns, and villages within Greater Galway area",
+      "Business potential assessed based on population density, economic activity, and accessibility",
+      "Some tourist destinations included (Clifden, Cong, Connemara villages) as they have businesses needing marketing",
+      "Gaeltacht areas included as they represent unique market segment",
+      "Business parks like Parkmore flagged as high-potential due to concentration of companies"
+    ]
+  }
+}

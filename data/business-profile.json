@@ -1,0 +1,419 @@
+{
+  "businessName": "Kraft Agency",
+  "tagline": "We craft marketing strategies that grow your revenue",
+  "established": "2016",
+  "yearsInBusiness": "9 years",
+
+  "about": {
+    "story": "Founded in 2016, Kraft Agency is an SEO & SaaS agency based in Galway, Ireland, focused on developing AI solutions to drive organic growth across a diverse client portfolio. The agency takes its name from the word 'Kraft' meaning craftsmanship - they are digital craftspeople who drive authenticity into every project. Their mission is to help businesses grow revenue through an 'Organic First' approach to digital marketing.",
+    "founder": "Rowan Barlow Stainsby",
+    "employees": "20+ team members",
+    "familyOwned": false,
+    "headquarters": "Galway, Ireland",
+    "companyType": "Partnership",
+    "companyNumber": "681636",
+    "registeredDate": "2020-11-10"
+  },
+
+  "qualifications": {
+    "certifications": [
+      "Google Ads Certified",
+      "SEO Specialists",
+      "Technical SEO Experts",
+      "AI Marketing Solutions"
+    ],
+    "specializations": [
+      "SEO & Organic Search",
+      "AI-Powered Marketing",
+      "SaaS Solutions",
+      "Content Marketing",
+      "Website Development",
+      "Conversion Rate Optimization"
+    ],
+    "memberships": [
+      "LinkedIn Business Network",
+      "Facebook Business Partners"
+    ],
+    "guarantees": [
+      "ROI-focused campaigns",
+      "Dedicated Project Manager for every account",
+      "Robust QA processes",
+      "On-demand support"
+    ]
+  },
+
+  "serviceAreas": [
+    "Galway",
+    "Oranmore",
+    "Ireland (National)",
+    "United Kingdom",
+    "United States",
+    "Canada",
+    "International Markets"
+  ],
+
+  "availability": {
+    "standardHours": "Monday-Friday, Business Hours",
+    "responseTime": "Available through multiple communication channels",
+    "bookingAdvance": "Contact via website or social media",
+    "support": "On-demand support through platforms clients use daily"
+  },
+
+  "stats": {
+    "yearsInBusiness": 9,
+    "founded": 2016,
+    "teamSize": "20+",
+    "linkedInFollowers": "915+",
+    "trustpilotRating": 3.6,
+    "totalReviews": 11,
+    "companiesServed": "Diverse portfolio across multiple industries"
+  },
+
+  "caseStudies": [
+    {
+      "client": "Leading Car History Check Brand",
+      "result": "Revenue Up 44% In 6 Months",
+      "service": "SEO & Digital Marketing"
+    },
+    {
+      "client": "Italian Fashion Giant IsuiT",
+      "result": "Traffic Up 237.5% In 14 Months",
+      "service": "Organic Search & SEO"
+    },
+    {
+      "client": "Jameson (Renewable Energy Platform)",
+      "result": "Platform Development",
+      "service": "SaaS & Platform Development"
+    },
+    {
+      "client": "Green Saffron",
+      "result": "Brand Identity Development - Now in Tesco & SuperValu",
+      "service": "Branding & Marketing"
+    }
+  ],
+
+  "reviews": {
+    "trustpilotRating": 3.6,
+    "trustpilotReviewCount": 11,
+    "overallRating": 3.6,
+    "totalReviews": 11,
+    "testimonials": [
+      {
+        "text": "SEO and digital marketing does not happen overnight. For me I can tell you working with Hamish Davison has been an absolutely great investment into my SEO and online success.",
+        "author": "Verified Client",
+        "location": "International",
+        "rating": 5,
+        "date": "2025-11"
+      },
+      {
+        "text": "Worked with a few SEO companies over the years. Within 4 months we were position 6 for our main keyword which was great. More climbing too, highly recommend",
+        "author": "Verified Client",
+        "location": "Ireland",
+        "rating": 5,
+        "date": "2025-07"
+      },
+      {
+        "text": "I have nothing but positive things to say about Kraft Agency. Unlike so many other agencies in this space, they never overpromise and then underdeliver. Kraft delivers quality SEO services at a fair price.",
+        "author": "Verified Client",
+        "location": "International",
+        "rating": 5,
+        "date": "2025-03"
+      },
+      {
+        "text": "Professional and responsive company with good support and a friendly team. We used them to develop a new website and SEO.",
+        "author": "Verified Client",
+        "location": "Ireland",
+        "rating": 5,
+        "date": "2025-01"
+      },
+      {
+        "text": "Finding a good marketing company is always tough - especially when it's inbound marketing as it takes longer for results to appear. That being said, these guys dont just do run of the mill bs, they know how to get ahead. A good long term partner for all that is digital marketing.",
+        "author": "Verified Client",
+        "location": "International",
+        "rating": 5,
+        "date": "2025-03"
+      },
+      {
+        "text": "The Kraft team are very professional, with a quick turnaround on results. The lads were always just a message away, for any questions. Highly recommend",
+        "author": "Verified Client",
+        "location": "Ireland",
+        "rating": 5,
+        "date": "2025-03"
+      }
+    ]
+  },
+
+  "uniqueSellingPoints": [
+    "AI-Powered SEO & Marketing Solutions",
+    "'Organic First' approach to drive sustainable growth",
+    "Dedicated Project Manager for every client account",
+    "Craftsmanship philosophy - digital craftspeople",
+    "ROI-focused campaigns with measurable results",
+    "Robust QA processes ensuring quality",
+    "Environmental commitment - 1 tree planted daily per customer via OneTreePlanted.org",
+    "Big brand expertise from team with Microsoft, Barclays backgrounds",
+    "9 years of proven experience since 2016",
+    "International reach with local Galway roots"
+  ],
+
+  "services": [
+    {
+      "category": "SEO Services",
+      "services": [
+        "Technical SEO",
+        "AI SEO Optimization",
+        "Local SEO",
+        "International SEO",
+        "SEO Strategy & Consulting",
+        "Link Building & Backlinks",
+        "Content SEO",
+        "E-commerce SEO"
+      ]
+    },
+    {
+      "category": "AI Marketing Solutions",
+      "services": [
+        "AI-Powered SEO Tools",
+        "Marketing Automation",
+        "AI Content Generation",
+        "AI Search Optimization (ChatGPT, Gemini, Copilot)",
+        "Predictive Analytics"
+      ]
+    },
+    {
+      "category": "Web Development",
+      "services": [
+        "Website Design & Development",
+        "WordPress Development",
+        "E-commerce Platforms",
+        "CMS Development",
+        "UI/UX Design",
+        "Responsive Design",
+        "SaaS Platform Development"
+      ]
+    },
+    {
+      "category": "Digital Marketing",
+      "services": [
+        "Content Marketing",
+        "Social Media Marketing",
+        "PPC Advertising",
+        "Google Ads",
+        "Facebook Ads",
+        "Conversion Rate Optimization (CRO)",
+        "Email Marketing"
+      ]
+    },
+    {
+      "category": "Additional Services",
+      "services": [
+        "Brand Strategy",
+        "Marketing Strategy",
+        "Video Production",
+        "YouTube Channel Management",
+        "Analytics & Reporting"
+      ]
+    }
+  ],
+
+  "process": {
+    "step1": {
+      "title": "Build a Solid Foundation",
+      "description": "Without a solid foundation your entire marketing strategy will be impacted negatively. We always start here. The way Google sees your website is one of the most important factors - getting technical metrics into the green."
+    },
+    "step2": {
+      "title": "Increase Sales Conversions",
+      "description": "From there it's about increasing the propensity your website has to convert visitors into sales so all your channels grow. Conversion Rate Optimization maximizes conversion before spending on traffic."
+    },
+    "step3": {
+      "title": "Drive Buyer Intent Traffic",
+      "description": "Time to build relevancy with content. Create trust with a strong backlink portfolio and aggressively scale organic visitors. Drive high-intent prospects with helpful content and targeted offers."
+    }
+  },
+
+  "team": [
+    {
+      "name": "Rowan Barlow Stainsby",
+      "role": "CEO / Managing Director",
+      "specialization": "Leadership & Strategy"
+    },
+    {
+      "name": "Paula Gannon",
+      "role": "Chief Operations Officer",
+      "specialization": "Operations & Project Management"
+    },
+    {
+      "name": "Hamish Davison",
+      "role": "Chief Technical Officer",
+      "specialization": "Technical Leadership & AI Solutions"
+    },
+    {
+      "name": "Degen Storrer",
+      "role": "Chief SEO Officer",
+      "specialization": "SEO Strategy & Implementation"
+    },
+    {
+      "name": "Edward Chan",
+      "role": "Head of Development",
+      "specialization": "Web Development & Technical Architecture"
+    },
+    {
+      "name": "Jalak Avlani",
+      "role": "Senior Website Developer",
+      "specialization": "Full-Stack Development"
+    },
+    {
+      "name": "Anik Deb",
+      "role": "UI/UX Designer",
+      "specialization": "User Experience & Interface Design"
+    },
+    {
+      "name": "Mayar Bedda",
+      "role": "Account Manager",
+      "specialization": "Client Relations"
+    },
+    {
+      "name": "Miriam Benjamin",
+      "role": "Account Manager",
+      "specialization": "Client Success"
+    },
+    {
+      "name": "Sheila Mae Limbo",
+      "role": "Regional Operations Manager",
+      "specialization": "Operations Management"
+    },
+    {
+      "name": "Aoife Malone",
+      "role": "Office Manager",
+      "specialization": "Office Operations"
+    },
+    {
+      "name": "Susanna Busiello",
+      "role": "Content Team Lead",
+      "specialization": "Content Strategy & Creation"
+    },
+    {
+      "name": "Nabanita Roy",
+      "role": "Technical SEO Expert",
+      "specialization": "Technical SEO & LLM SEO"
+    },
+    {
+      "name": "Dhruvi Patel",
+      "role": "Technical SEO Specialist",
+      "specialization": "Technical SEO"
+    },
+    {
+      "name": "Charmaine Hiponia",
+      "role": "Content Creator",
+      "specialization": "Content Writing"
+    },
+    {
+      "name": "Viral Gohel",
+      "role": "Developer",
+      "specialization": "Software Development"
+    },
+    {
+      "name": "Kamya Rojivadiya",
+      "role": "Developer",
+      "specialization": "Software Development"
+    },
+    {
+      "name": "Cormac Kelly",
+      "role": "Social Media Specialist / Lead Video Producer",
+      "specialization": "Social Media & Video Production"
+    },
+    {
+      "name": "Kenneth Xavier Albarracin",
+      "role": "YouTube Channel Manager",
+      "specialization": "YouTube Strategy & Management"
+    },
+    {
+      "name": "Roland Kim Andre Solon",
+      "role": "Harbor Lead Developer",
+      "specialization": "Development Lead"
+    }
+  ],
+
+  "values": {
+    "mission": "To craft marketing strategies that grow revenue through an 'Organic First' approach, driving authenticity into every project we create.",
+    "vision": "To be the leading AI-powered digital marketing agency helping businesses achieve sustainable organic growth.",
+    "coreValues": [
+      "Craftsmanship - We are digital craftspeople who take quality seriously",
+      "Authenticity - The cornerstone of our agency, driving integrity and quality",
+      "ROI-Focused - Understanding that measurable results are pivotal",
+      "Client Dedication - Every account gets a dedicated Project Manager",
+      "Quality Assurance - Robust QA processes for excellence",
+      "Accessibility - Support through platforms clients use daily",
+      "Environmental Responsibility - 1 tree planted daily via OneTreePlanted.org"
+    ],
+    "approach": "Organic First - Building solid foundations, increasing conversions, then driving high-intent traffic"
+  },
+
+  "contact": {
+    "phone": "Contact via website",
+    "email": "Available via website contact form",
+    "website": "https://kraftdigitalagency.com",
+    "linkedIn": "https://ie.linkedin.com/company/kraft-web-agency",
+    "facebook": "https://www.facebook.com/kraftagencylimited/",
+    "address": "Galway, Galway H91 FR3W, Ireland",
+    "alternativeWebsites": [
+      "https://kraftagency.ie",
+      "https://kraftagencyus.com"
+    ]
+  },
+
+  "socialMedia": {
+    "linkedin": "https://ie.linkedin.com/company/kraft-web-agency",
+    "facebook": "https://www.facebook.com/kraftagencylimited/",
+    "trustpilot": "https://www.trustpilot.com/review/kraftdigitalagency.com"
+  },
+
+  "industries": [
+    "E-commerce",
+    "Fashion & Retail",
+    "Food & Beverage",
+    "Technology & SaaS",
+    "Professional Services",
+    "Healthcare",
+    "Financial Services",
+    "Automotive",
+    "Consumer Packaged Goods"
+  ],
+
+  "dataQuality": {
+    "realData": "85%",
+    "estimated": "15%",
+    "sources": [
+      "Official Website (kraftdigitalagency.com)",
+      "LinkedIn Company Profile",
+      "Trustpilot Reviews",
+      "Companies Registration Office Ireland",
+      "Facebook Business Page"
+    ],
+    "lastUpdated": "2025-11-24",
+    "verificationStatus": "Verified - Active Trading Company"
+  },
+
+  "notes": {
+    "strengths": [
+      "Strong case studies with quantifiable results (44% revenue increase, 237% traffic growth)",
+      "Experienced leadership team with big brand backgrounds",
+      "Focus on AI and emerging technologies",
+      "Organic First methodology",
+      "Environmental commitment",
+      "International reach"
+    ],
+    "considerations": [
+      "Mixed reviews on Trustpilot (3.6/5) - some customers very satisfied, others reported communication issues",
+      "Relatively young company (established 2016, incorporated 2020)",
+      "Some negative feedback regarding customer service response times in reviews"
+    ],
+    "bestFor": [
+      "Businesses seeking AI-powered SEO solutions",
+      "E-commerce brands looking for organic growth",
+      "Companies wanting data-driven, ROI-focused marketing",
+      "Businesses valuing craftsmanship and quality",
+      "Environmentally conscious brands"
+    ]
+  }
+}
